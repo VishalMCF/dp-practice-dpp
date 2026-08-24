@@ -1,0 +1,241 @@
+<title>DP Ladder III — Hard-Only Gauntlet</title>
+<style>
+  :root{
+    --bg:#f2eeea; --surface:#ffffff; --surface-2:#e9e2da;
+    --ink:#241a12; --ink-muted:#6b5d4f; --border:#ddd1c2;
+    --rung-1:#2f6f8f; --rung-2:#3f7d63; --rung-3:#8a6c2f;
+    --rung-4:#6a4f8a; --rung-5:#a15a3a; --rung-6:#3a6b8a;
+    --rung-7:#5c7a3a; --rung-8:#8a3a5c; --rung-9:#4a4a7a;
+    --focus:#a1402f;
+    --font-display:'Iowan Old Style','Palatino Linotype','URW Palladio L',P052,Georgia,serif;
+    --font-body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --font-mono:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#171210; --surface:#201a16; --surface-2:#28211c;
+      --ink:#efe6dc; --ink-muted:#a89686; --border:#3a3129;
+      --rung-1:#6fb2d6; --rung-2:#7ec9a8; --rung-3:#d6ac5e;
+      --rung-4:#b39bde; --rung-5:#e08c66; --rung-6:#6fa8d6;
+      --rung-7:#9dc06a; --rung-8:#dd85ac; --rung-9:#9797df;
+      --focus:#e08c66;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#171210; --surface:#201a16; --surface-2:#28211c;
+    --ink:#efe6dc; --ink-muted:#a89686; --border:#3a3129;
+    --rung-1:#6fb2d6; --rung-2:#7ec9a8; --rung-3:#d6ac5e;
+    --rung-4:#b39bde; --rung-5:#e08c66; --rung-6:#6fa8d6;
+    --rung-7:#9dc06a; --rung-8:#dd85ac; --rung-9:#9797df;
+    --focus:#e08c66;
+  }
+  :root[data-theme="light"]{
+    --bg:#f2eeea; --surface:#ffffff; --surface-2:#e9e2da;
+    --ink:#241a12; --ink-muted:#6b5d4f; --border:#ddd1c2;
+    --rung-1:#2f6f8f; --rung-2:#3f7d63; --rung-3:#8a6c2f;
+    --rung-4:#6a4f8a; --rung-5:#a15a3a; --rung-6:#3a6b8a;
+    --rung-7:#5c7a3a; --rung-8:#8a3a5c; --rung-9:#4a4a7a;
+    --focus:#a1402f;
+  }
+  *{box-sizing:border-box;}
+  html{background:var(--bg);}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.55;max-width:920px;margin:0 auto;padding:2.5rem 1.25rem 5rem;}
+  ::selection{background:var(--focus);color:var(--surface);}
+  a{color:var(--focus);}
+  :focus-visible{outline:2px solid var(--focus);outline-offset:2px;}
+  header.page-head{display:flex;flex-direction:column;gap:0.6rem;padding-bottom:1.6rem;border-bottom:1px solid var(--border);margin-bottom:1.8rem;}
+  .eyebrow{font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink-muted);}
+  h1{font-family:var(--font-display);font-weight:600;font-size:clamp(1.8rem,4vw,2.5rem);margin:0;text-wrap:balance;letter-spacing:-0.01em;}
+  h1 .arrow{color:var(--ink-muted);font-weight:400;padding:0 0.3rem;}
+  .subhead{color:var(--ink-muted);font-size:0.98rem;max-width:64ch;}
+  .progress-bar-wrap{display:flex;align-items:center;gap:0.9rem;margin-top:0.6rem;font-family:var(--font-mono);font-size:0.82rem;color:var(--ink-muted);}
+  .progress-track{flex:1;height:8px;border-radius:5px;background:var(--surface-2);overflow:hidden;border:1px solid var(--border);}
+  .progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--rung-1),var(--rung-9));transition:width 0.35s ease;}
+  #progress-label{font-variant-numeric:tabular-nums;white-space:nowrap;}
+  nav.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.4rem 1rem;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1rem 1.2rem;margin-bottom:2.2rem;}
+  nav.toc a{display:flex;align-items:baseline;gap:0.5rem;text-decoration:none;color:var(--ink);font-size:0.88rem;padding:0.15rem 0;}
+  nav.toc a:hover{color:var(--focus);}
+  .toc-num{font-family:var(--font-mono);color:var(--ink-muted);font-size:0.78rem;width:1.1rem;}
+  .toc-dot{width:8px;height:8px;border-radius:50%;flex:none;}
+  section.pattern{margin-bottom:2.2rem;scroll-margin-top:1rem;}
+  .pattern-head{display:flex;align-items:baseline;gap:0.7rem;border-left:3px solid var(--accent);padding-left:0.85rem;margin-bottom:0.6rem;}
+  .pattern-num{font-family:var(--font-mono);color:var(--accent);font-size:0.85rem;}
+  h2{font-family:var(--font-display);font-size:1.3rem;font-weight:600;margin:0;color:var(--ink);}
+  ul.problems{list-style:none;margin:0 0 0 0.85rem;padding:0;border-left:1px dashed var(--border);}
+  .problem-row{display:flex;align-items:flex-start;gap:0.7rem;padding:0.5rem 0 0.5rem 0.9rem;border-bottom:1px solid var(--border);}
+  ul.problems li:last-child .problem-row{border-bottom:none;}
+  input[type="checkbox"]{appearance:none;width:17px;height:17px;border:1.5px solid var(--border);border-radius:4px;margin-top:0.2rem;flex:none;cursor:pointer;background:var(--surface);display:grid;place-content:center;}
+  input[type="checkbox"]::after{content:"";width:9px;height:9px;border-radius:2px;background:var(--accent);transform:scale(0);transition:transform 0.12s ease;}
+  input[type="checkbox"]:checked::after{transform:scale(1);}
+  input[type="checkbox"]:checked{border-color:var(--accent);}
+  .problem-row.done .problem-title{color:var(--ink-muted);text-decoration:line-through;text-decoration-color:var(--border);}
+  .problem-main{flex:1;min-width:0;}
+  .problem-title-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:0.5rem;row-gap:0.15rem;}
+  .problem-title{font-weight:600;font-size:0.95rem;text-decoration:none;color:var(--ink);}
+  .problem-title:hover{color:var(--accent);}
+  .hard-chip{font-family:var(--font-mono);font-size:0.68rem;font-weight:700;letter-spacing:0.03em;padding:0.05rem 0.4rem;border-radius:4px;border:1px solid var(--focus);color:var(--focus);}
+  .problem-meta{font-size:0.78rem;color:var(--ink-muted);margin-top:0.15rem;}
+  footer{margin-top:3rem;padding-top:1.3rem;border-top:1px solid var(--border);font-size:0.8rem;color:var(--ink-muted);font-family:var(--font-mono);line-height:1.7;}
+  @media (max-width:520px){body{padding:1.6rem 1rem 4rem;} nav.toc{grid-template-columns:1fr;}}
+</style>
+
+<header class="page-head">
+  <span class="eyebrow">Practice ladder III · Hard-only · contests ranked 101–200, zero overlap with Ladders I &amp; II</span>
+  <h1>Dynamic Programming<span class="arrow">·</span>Hard-Only Gauntlet</h1>
+  <p class="subhead">No foundations, no warm-ups — every problem below is Hard difficulty and DP-tagged, pulled from a completely fresh window of 100 older contests (ranks 101–200 back from today) so nothing repeats Ladders I or II. 55 problems, same 9-pattern taxonomy, sorted flat within each pattern (no Q3/Q4 tiering — a couple of these are Q3-slot problems that happened to be Hard, which is itself useful signal: they're the rare medium-slot problem that spiked to Hard).</p>
+  <div class="progress-bar-wrap">
+    <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+    <span id="progress-label">0 / 0 solved</span>
+  </div>
+</header>
+
+<nav class="toc" id="toc"></nav>
+<main id="ladder"></main>
+
+<footer>
+  Data: leetcode.com/graphql (topicTags, difficulty) + contest/api/info, contests ranked 101–150 (Weekly 449→Biweekly 140) and 151–200 (Weekly 416→383), 400 problems scanned, 55 Hard+DP matches, 0 lookup failures.<br>
+  Checkboxes persist locally in this browser (localStorage) — nothing is sent anywhere.
+</footer>
+
+<script>
+const DATA = [
+  { id:"1d", accent:"--rung-1", title:"1D DP & State Machines (10)", items:[
+    {t:"Maximum Score of Non-overlapping Intervals", s:"maximum-score-of-non-overlapping-intervals", meta:"Q4 \u00b7 Weekly Contest 431"},
+    {t:"Sum of Good Subsequences", s:"sum-of-good-subsequences", meta:"Q3 \u00b7 Weekly Contest 423"},
+    {t:"Count The Number of Winning Sequences", s:"count-the-number-of-winning-sequences", meta:"Q3 \u00b7 Weekly Contest 419"},
+    {t:"Maximum XOR Score Subarray Queries", s:"maximum-xor-score-subarray-queries", meta:"Q4 \u00b7 Weekly Contest 413"},
+    {t:"Count the Number of Inversions", s:"count-the-number-of-inversions", meta:"Q4 \u00b7 Biweekly Contest 133"},
+    {t:"Find the Maximum Length of a Good Subsequence II", s:"find-the-maximum-length-of-a-good-subsequence-ii", meta:"Q4 \u00b7 Biweekly Contest 132"},
+    {t:"Find Number of Ways to Reach the K-th Stair", s:"find-number-of-ways-to-reach-the-k-th-stair", meta:"Q4 \u00b7 Weekly Contest 398"},
+    {t:"Find All Possible Stable Binary Arrays II", s:"find-all-possible-stable-binary-arrays-ii", meta:"Q4 \u00b7 Biweekly Contest 129"},
+    {t:"Maximum Strength of K Disjoint Subarrays", s:"maximum-strength-of-k-disjoint-subarrays", meta:"Q4 \u00b7 Weekly Contest 388"},
+    {t:"Maximize Consecutive Elements in an Array After Modification", s:"maximize-consecutive-elements-in-an-array-after-modification", meta:"Q4 \u00b7 Biweekly Contest 124"},
+  ]},
+  { id:"knapsack", accent:"--rung-2", title:"Knapsack — 0/1, Unbounded, Choose-Exactly-K (4)", items:[
+    {t:"Maximum Product of Subsequences With an Alternating Sum Equal to K", s:"maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k", meta:"Q3 \u00b7 Weekly Contest 444"},
+    {t:"Find the Number of Subsequences With Equal GCD", s:"find-the-number-of-subsequences-with-equal-gcd", meta:"Q3 \u00b7 Weekly Contest 421"},
+    {t:"Find the Sum of Subsequence Powers", s:"find-the-sum-of-subsequence-powers", meta:"Q4 \u00b7 Biweekly Contest 127"},
+    {t:"Find the Sum of the Power of All Subsequences", s:"find-the-sum-of-the-power-of-all-subsequences", meta:"Q4 \u00b7 Biweekly Contest 126"},
+  ]},
+  { id:"grid", accent:"--rung-3", title:"Grid & Matrix DP (5)", items:[
+    {t:"Length of Longest V-Shaped Diagonal Segment", s:"length-of-longest-v-shaped-diagonal-segment", meta:"Q4 \u00b7 Weekly Contest 437"},
+    {t:"Find the Maximum Number of Fruits Collected", s:"find-the-maximum-number-of-fruits-collected", meta:"Q4 \u00b7 Biweekly Contest 144"},
+    {t:"Maximum Value Sum by Placing Three Rooks I", s:"maximum-value-sum-by-placing-three-rooks-i", meta:"Q3 \u00b7 Biweekly Contest 137"},
+    {t:"Maximum Value Sum by Placing Three Rooks II", s:"maximum-value-sum-by-placing-three-rooks-ii", meta:"Q4 \u00b7 Biweekly Contest 137"},
+    {t:"Maximum Score From Grid Operations", s:"maximum-score-from-grid-operations", meta:"Q4 \u00b7 Biweekly Contest 135"},
+  ]},
+  { id:"multiseq", accent:"--rung-4", title:"Multi-Sequence & String DP (5)", items:[
+    {t:"Longest Palindrome After Substring Concatenation II", s:"longest-palindrome-after-substring-concatenation-ii", meta:"Q3 \u00b7 Weekly Contest 443"},
+    {t:"Minimum Cost Good Caption", s:"minimum-cost-good-caption", meta:"Q4 \u00b7 Biweekly Contest 149"},
+    {t:"Minimum Operations to Make Character Frequencies Equal", s:"minimum-operations-to-make-character-frequencies-equal", meta:"Q4 \u00b7 Weekly Contest 428"},
+    {t:"Find the Original Typed String II", s:"find-the-original-typed-string-ii", meta:"Q4 \u00b7 Biweekly Contest 142"},
+    {t:"Construct String with Minimum Cost", s:"construct-string-with-minimum-cost", meta:"Q4 \u00b7 Weekly Contest 405"},
+  ]},
+  { id:"bitmask", accent:"--rung-5", title:"Bitmask & Subset-State DP (8)", items:[
+    {t:"Find Sum of Array Product of Magical Sequences", s:"find-sum-of-array-product-of-magical-sequences", meta:"Q4 \u00b7 Weekly Contest 448"},
+    {t:"Concatenated Divisibility", s:"concatenated-divisibility", meta:"Q3 \u00b7 Weekly Contest 447"},
+    {t:"Maximum Profit from Valid Topological Order in DAG", s:"maximum-profit-from-valid-topological-order-in-dag", meta:"Q4 \u00b7 Biweekly Contest 155"},
+    {t:"Minimum Increments for Target Multiples in an Array", s:"minimum-increments-for-target-multiples-in-an-array", meta:"Q3 \u00b7 Weekly Contest 435"},
+    {t:"Find the Maximum Sequence Value of Array", s:"find-the-maximum-sequence-value-of-array", meta:"Q3 \u00b7 Biweekly Contest 139"},
+    {t:"Select Cells in Grid With Maximum Score", s:"select-cells-in-grid-with-maximum-score", meta:"Q3 \u00b7 Weekly Contest 413"},
+    {t:"Maximum Total Reward Using Operations II", s:"maximum-total-reward-using-operations-ii", meta:"Q4 \u00b7 Weekly Contest 401"},
+    {t:"Find the Minimum Cost Array Permutation", s:"find-the-minimum-cost-array-permutation", meta:"Q4 \u00b7 Weekly Contest 397"},
+  ]},
+  { id:"digit", accent:"--rung-6", title:"Digit DP & Math-Driven Counting (9)", items:[
+    {t:"Count Numbers with Non-Decreasing Digits ", s:"count-numbers-with-non-decreasing-digits", meta:"Q4 \u00b7 Weekly Contest 445"},
+    {t:"Count Beautiful Numbers", s:"count-beautiful-numbers", meta:"Q4 \u00b7 Weekly Contest 441"},
+    {t:"Count Substrings Divisible By Last Digit", s:"count-substrings-divisible-by-last-digit", meta:"Q3 \u00b7 Weekly Contest 436"},
+    {t:"Count K-Reducible Numbers Less Than N", s:"count-k-reducible-numbers-less-than-n", meta:"Q4 \u00b7 Weekly Contest 423"},
+    {t:"Count Number of Balanced Permutations", s:"count-number-of-balanced-permutations", meta:"Q4 \u00b7 Weekly Contest 422"},
+    {t:"Find the Number of Possible Ways for an Event", s:"find-the-number-of-possible-ways-for-an-event", meta:"Q4 \u00b7 Biweekly Contest 141"},
+    {t:"Find the Largest Palindrome Divisible by K", s:"find-the-largest-palindrome-divisible-by-k", meta:"Q3 \u00b7 Weekly Contest 411"},
+    {t:"Find the Count of Monotonic Pairs I", s:"find-the-count-of-monotonic-pairs-i", meta:"Q3 \u00b7 Weekly Contest 410"},
+    {t:"Find the Count of Monotonic Pairs II", s:"find-the-count-of-monotonic-pairs-ii", meta:"Q4 \u00b7 Weekly Contest 410"},
+  ]},
+  { id:"tree", accent:"--rung-7", title:"Tree DP (4)", items:[
+    {t:"Subtree Inversion Sum", s:"subtree-inversion-sum", meta:"Q4 \u00b7 Biweekly Contest 156"},
+    {t:"Maximize Sum of Weights after Edge Removals", s:"maximize-sum-of-weights-after-edge-removals", meta:"Q4 \u00b7 Weekly Contest 425"},
+    {t:"Time Taken to Mark All Nodes", s:"time-taken-to-mark-all-nodes", meta:"Q4 \u00b7 Biweekly Contest 136"},
+    {t:"Find the Maximum Sum of Node Values", s:"find-the-maximum-sum-of-node-values", meta:"Q4 \u00b7 Biweekly Contest 125"},
+  ]},
+  { id:"dsopt", accent:"--rung-8", title:"DP + Data-Structure Optimization (9)", items:[
+    {t:"Merge Operations for Minimum Travel Time", s:"merge-operations-for-minimum-travel-time", meta:"Q3 \u00b7 Weekly Contest 448"},
+    {t:"Minimum Operations to Make Elements Within K Subarrays Equal", s:"minimum-operations-to-make-elements-within-k-subarrays-equal", meta:"Q4 \u00b7 Weekly Contest 443"},
+    {t:"Minimum Cost to Divide Array Into Subarrays", s:"minimum-cost-to-divide-array-into-subarrays", meta:"Q3 \u00b7 Biweekly Contest 153"},
+    {t:"Maximize Subarray Sum After Removing All Occurrences of One Element", s:"maximize-subarray-sum-after-removing-all-occurrences-of-one-element", meta:"Q4 \u00b7 Biweekly Contest 147"},
+    {t:"Total Characters in String After Transformations II", s:"total-characters-in-string-after-transformations-ii", meta:"Q4 \u00b7 Weekly Contest 421"},
+    {t:"Minimum Number of Valid Strings to Form Target II", s:"minimum-number-of-valid-strings-to-form-target-ii", meta:"Q4 \u00b7 Weekly Contest 415"},
+    {t:"Minimum Operations to Make Array Equal to Target", s:"minimum-operations-to-make-array-equal-to-target", meta:"Q4 \u00b7 Weekly Contest 407"},
+    {t:"Maximum Sum of Subsequence With Non-adjacent Elements", s:"maximum-sum-of-subsequence-with-non-adjacent-elements", meta:"Q4 \u00b7 Weekly Contest 399"},
+    {t:"Minimum Sum of Values by Dividing Array", s:"minimum-sum-of-values-by-dividing-array", meta:"Q4 \u00b7 Weekly Contest 393"},
+  ]},
+  { id:"graph", accent:"--rung-9", title:"Graph-State DP (1)", items:[
+    {t:"Path Existence Queries in a Graph II", s:"path-existence-queries-in-a-graph-ii", meta:"Q4 \u00b7 Weekly Contest 447"},
+  ]},
+];
+</script>
+<script>
+const tocEl = document.getElementById('toc');
+const ladderEl = document.getElementById('ladder');
+let allSlugs = [];
+
+DATA.forEach((section, idx) => {
+  const accentVar = `var(${section.accent})`;
+  const a = document.createElement('a');
+  a.href = `#${section.id}`;
+  a.innerHTML = `<span class="toc-num">${String(idx+1).padStart(2,'0')}</span><span class="toc-dot" style="background:${accentVar}"></span>${section.title}`;
+  tocEl.appendChild(a);
+
+  const sec = document.createElement('section');
+  sec.className = 'pattern';
+  sec.id = section.id;
+  sec.style.setProperty('--accent', accentVar);
+
+  const items = section.items.map(p => {
+    allSlugs.push(p.s);
+    return `<li><div class="problem-row" data-slug="${p.s}">
+      <input type="checkbox" data-slug="${p.s}" aria-label="Mark ${p.t} as solved">
+      <div class="problem-main">
+        <div class="problem-title-line">
+          <a class="problem-title" href="https://leetcode.com/problems/${p.s}/" target="_blank" rel="noopener">${p.t}</a>
+          <span class="hard-chip">HARD</span>
+        </div>
+        <div class="problem-meta">${p.meta}</div>
+      </div>
+    </div></li>`;
+  }).join('');
+
+  sec.innerHTML = `
+    <div class="pattern-head">
+      <span class="pattern-num">${String(idx+1).padStart(2,'0')}</span>
+      <h2>${section.title}</h2>
+    </div>
+    <ul class="problems">${items}</ul>
+  `;
+  ladderEl.appendChild(sec);
+});
+
+const STORAGE_KEY = 'dpLadder3Progress_1614to1850';
+function loadDone(){ try { return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]')); } catch(e){ return new Set(); } }
+function saveDone(done){ localStorage.setItem(STORAGE_KEY, JSON.stringify([...done])); }
+let done = loadDone();
+
+function updateProgress(){
+  const total = allSlugs.length;
+  const solved = allSlugs.filter(s => done.has(s)).length;
+  document.getElementById('progress-label').textContent = `${solved} / ${total} solved`;
+  document.getElementById('progress-fill').style.width = total ? `${(solved/total)*100}%` : '0%';
+}
+document.querySelectorAll('input[type="checkbox"][data-slug]').forEach(cb => {
+  const slug = cb.dataset.slug;
+  if (done.has(slug)) { cb.checked = true; const row = cb.closest('.problem-row'); if (row) row.classList.add('done'); }
+  cb.addEventListener('change', () => {
+    if (cb.checked) done.add(slug); else done.delete(slug);
+    saveDone(done);
+    const row = cb.closest('.problem-row');
+    if (row) row.classList.toggle('done', cb.checked);
+    updateProgress();
+  });
+});
+updateProgress();
+</script>

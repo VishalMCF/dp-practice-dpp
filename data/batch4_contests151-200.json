@@ -1,0 +1,3572 @@
+{
+  "contests": [
+    {
+      "contest_slug": "weekly-contest-416",
+      "title": "Weekly Contest 416",
+      "start_time": 1726972200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-415",
+      "title": "Weekly Contest 415",
+      "start_time": 1726367400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-139",
+      "title": "Biweekly Contest 139",
+      "start_time": 1726324200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-414",
+      "title": "Weekly Contest 414",
+      "start_time": 1725762600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-413",
+      "title": "Weekly Contest 413",
+      "start_time": 1725157800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-138",
+      "title": "Biweekly Contest 138",
+      "start_time": 1725114600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-412",
+      "title": "Weekly Contest 412",
+      "start_time": 1724553000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-411",
+      "title": "Weekly Contest 411",
+      "start_time": 1723948200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-137",
+      "title": "Biweekly Contest 137",
+      "start_time": 1723905000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-410",
+      "title": "Weekly Contest 410",
+      "start_time": 1723343400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-409",
+      "title": "Weekly Contest 409",
+      "start_time": 1722738600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-136",
+      "title": "Biweekly Contest 136",
+      "start_time": 1722695400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-408",
+      "title": "Weekly Contest 408",
+      "start_time": 1722133800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-407",
+      "title": "Weekly Contest 407",
+      "start_time": 1721529000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-135",
+      "title": "Biweekly Contest 135",
+      "start_time": 1721485800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-406",
+      "title": "Weekly Contest 406",
+      "start_time": 1720924200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-405",
+      "title": "Weekly Contest 405",
+      "start_time": 1720319400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-134",
+      "title": "Biweekly Contest 134",
+      "start_time": 1720276200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-404",
+      "title": "Weekly Contest 404",
+      "start_time": 1719714600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-403",
+      "title": "Weekly Contest 403",
+      "start_time": 1719109800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-133",
+      "title": "Biweekly Contest 133",
+      "start_time": 1719066600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-402",
+      "title": "Weekly Contest 402",
+      "start_time": 1718505000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-401",
+      "title": "Weekly Contest 401",
+      "start_time": 1717900200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-132",
+      "title": "Biweekly Contest 132",
+      "start_time": 1717857000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-400",
+      "title": "Weekly Contest 400",
+      "start_time": 1717295400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-399",
+      "title": "Weekly Contest 399",
+      "start_time": 1716690600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-131",
+      "title": "Biweekly Contest 131",
+      "start_time": 1716647400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-398",
+      "title": "Weekly Contest 398",
+      "start_time": 1716085800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-397",
+      "title": "Weekly Contest 397",
+      "start_time": 1715481000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-130",
+      "title": "Biweekly Contest 130",
+      "start_time": 1715437800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-396",
+      "title": "Weekly Contest 396",
+      "start_time": 1714876200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-395",
+      "title": "Weekly Contest 395",
+      "start_time": 1714271400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-129",
+      "title": "Biweekly Contest 129",
+      "start_time": 1714228200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-394",
+      "title": "Weekly Contest 394",
+      "start_time": 1713666600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-393",
+      "title": "Weekly Contest 393",
+      "start_time": 1713061800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-128",
+      "title": "Biweekly Contest 128",
+      "start_time": 1713018600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-392",
+      "title": "Weekly Contest 392",
+      "start_time": 1712457000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-391",
+      "title": "Weekly Contest 391",
+      "start_time": 1711852200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-127",
+      "title": "Biweekly Contest 127",
+      "start_time": 1711809000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-390",
+      "title": "Weekly Contest 390",
+      "start_time": 1711247400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-389",
+      "title": "Weekly Contest 389",
+      "start_time": 1710642600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-126",
+      "title": "Biweekly Contest 126",
+      "start_time": 1710599400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-388",
+      "title": "Weekly Contest 388",
+      "start_time": 1710037800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-387",
+      "title": "Weekly Contest 387",
+      "start_time": 1709433000,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-125",
+      "title": "Biweekly Contest 125",
+      "start_time": 1709389800,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-386",
+      "title": "Weekly Contest 386",
+      "start_time": 1708828200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-385",
+      "title": "Weekly Contest 385",
+      "start_time": 1708223400,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "biweekly-contest-124",
+      "title": "Biweekly Contest 124",
+      "start_time": 1708180200,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-384",
+      "title": "Weekly Contest 384",
+      "start_time": 1707618600,
+      "num_questions": 4
+    },
+    {
+      "contest_slug": "weekly-contest-383",
+      "title": "Weekly Contest 383",
+      "start_time": 1707013800,
+      "num_questions": 4
+    }
+  ],
+  "problem_tuples": [
+    {
+      "contest_slug": "weekly-contest-416",
+      "contest_title": "Weekly Contest 416",
+      "position": 1,
+      "problem_slug": "report-spam-message",
+      "question_title": "Report Spam Message"
+    },
+    {
+      "contest_slug": "weekly-contest-416",
+      "contest_title": "Weekly Contest 416",
+      "position": 2,
+      "problem_slug": "minimum-number-of-seconds-to-make-mountain-height-zero",
+      "question_title": "Minimum Number of Seconds to Make Mountain Height Zero"
+    },
+    {
+      "contest_slug": "weekly-contest-416",
+      "contest_title": "Weekly Contest 416",
+      "position": 3,
+      "problem_slug": "count-substrings-that-can-be-rearranged-to-contain-a-string-i",
+      "question_title": "Count Substrings That Can Be Rearranged to Contain a String I"
+    },
+    {
+      "contest_slug": "weekly-contest-416",
+      "contest_title": "Weekly Contest 416",
+      "position": 4,
+      "problem_slug": "count-substrings-that-can-be-rearranged-to-contain-a-string-ii",
+      "question_title": "Count Substrings That Can Be Rearranged to Contain a String II"
+    },
+    {
+      "contest_slug": "weekly-contest-415",
+      "contest_title": "Weekly Contest 415",
+      "position": 1,
+      "problem_slug": "the-two-sneaky-numbers-of-digitville",
+      "question_title": "The Two Sneaky Numbers of Digitville"
+    },
+    {
+      "contest_slug": "weekly-contest-415",
+      "contest_title": "Weekly Contest 415",
+      "position": 2,
+      "problem_slug": "maximum-multiplication-score",
+      "question_title": "Maximum Multiplication Score"
+    },
+    {
+      "contest_slug": "weekly-contest-415",
+      "contest_title": "Weekly Contest 415",
+      "position": 3,
+      "problem_slug": "minimum-number-of-valid-strings-to-form-target-i",
+      "question_title": "Minimum Number of Valid Strings to Form Target I"
+    },
+    {
+      "contest_slug": "weekly-contest-415",
+      "contest_title": "Weekly Contest 415",
+      "position": 4,
+      "problem_slug": "minimum-number-of-valid-strings-to-form-target-ii",
+      "question_title": "Minimum Number of Valid Strings to Form Target II"
+    },
+    {
+      "contest_slug": "biweekly-contest-139",
+      "contest_title": "Biweekly Contest 139",
+      "position": 1,
+      "problem_slug": "find-indices-of-stable-mountains",
+      "question_title": "Find Indices of Stable Mountains"
+    },
+    {
+      "contest_slug": "biweekly-contest-139",
+      "contest_title": "Biweekly Contest 139",
+      "position": 2,
+      "problem_slug": "find-a-safe-walk-through-a-grid",
+      "question_title": "Find a Safe Walk Through a Grid"
+    },
+    {
+      "contest_slug": "biweekly-contest-139",
+      "contest_title": "Biweekly Contest 139",
+      "position": 3,
+      "problem_slug": "find-the-maximum-sequence-value-of-array",
+      "question_title": "Find the Maximum Sequence Value of Array"
+    },
+    {
+      "contest_slug": "biweekly-contest-139",
+      "contest_title": "Biweekly Contest 139",
+      "position": 4,
+      "problem_slug": "length-of-the-longest-increasing-path",
+      "question_title": "Length of the Longest Increasing Path"
+    },
+    {
+      "contest_slug": "weekly-contest-414",
+      "contest_title": "Weekly Contest 414",
+      "position": 1,
+      "problem_slug": "convert-date-to-binary",
+      "question_title": "Convert Date to Binary"
+    },
+    {
+      "contest_slug": "weekly-contest-414",
+      "contest_title": "Weekly Contest 414",
+      "position": 2,
+      "problem_slug": "maximize-score-of-numbers-in-ranges",
+      "question_title": "Maximize Score of Numbers in Ranges"
+    },
+    {
+      "contest_slug": "weekly-contest-414",
+      "contest_title": "Weekly Contest 414",
+      "position": 3,
+      "problem_slug": "reach-end-of-array-with-max-score",
+      "question_title": "Reach End of Array With Max Score"
+    },
+    {
+      "contest_slug": "weekly-contest-414",
+      "contest_title": "Weekly Contest 414",
+      "position": 4,
+      "problem_slug": "maximum-number-of-moves-to-kill-all-pawns",
+      "question_title": "Maximum Number of Moves to Kill All Pawns"
+    },
+    {
+      "contest_slug": "weekly-contest-413",
+      "contest_title": "Weekly Contest 413",
+      "position": 1,
+      "problem_slug": "check-if-two-chessboard-squares-have-the-same-color",
+      "question_title": "Check if Two Chessboard Squares Have the Same Color"
+    },
+    {
+      "contest_slug": "weekly-contest-413",
+      "contest_title": "Weekly Contest 413",
+      "position": 2,
+      "problem_slug": "k-th-nearest-obstacle-queries",
+      "question_title": "K-th Nearest Obstacle Queries"
+    },
+    {
+      "contest_slug": "weekly-contest-413",
+      "contest_title": "Weekly Contest 413",
+      "position": 3,
+      "problem_slug": "select-cells-in-grid-with-maximum-score",
+      "question_title": "Select Cells in Grid With Maximum Score"
+    },
+    {
+      "contest_slug": "weekly-contest-413",
+      "contest_title": "Weekly Contest 413",
+      "position": 4,
+      "problem_slug": "maximum-xor-score-subarray-queries",
+      "question_title": "Maximum XOR Score Subarray Queries"
+    },
+    {
+      "contest_slug": "biweekly-contest-138",
+      "contest_title": "Biweekly Contest 138",
+      "position": 1,
+      "problem_slug": "find-the-key-of-the-numbers",
+      "question_title": "Find the Key of the Numbers"
+    },
+    {
+      "contest_slug": "biweekly-contest-138",
+      "contest_title": "Biweekly Contest 138",
+      "position": 2,
+      "problem_slug": "hash-divided-string",
+      "question_title": "Hash Divided String"
+    },
+    {
+      "contest_slug": "biweekly-contest-138",
+      "contest_title": "Biweekly Contest 138",
+      "position": 3,
+      "problem_slug": "find-the-count-of-good-integers",
+      "question_title": "Find the Count of Good Integers"
+    },
+    {
+      "contest_slug": "biweekly-contest-138",
+      "contest_title": "Biweekly Contest 138",
+      "position": 4,
+      "problem_slug": "minimum-amount-of-damage-dealt-to-bob",
+      "question_title": "Minimum Amount of Damage Dealt to Bob"
+    },
+    {
+      "contest_slug": "weekly-contest-412",
+      "contest_title": "Weekly Contest 412",
+      "position": 1,
+      "problem_slug": "final-array-state-after-k-multiplication-operations-i",
+      "question_title": "Final Array State After K Multiplication Operations I"
+    },
+    {
+      "contest_slug": "weekly-contest-412",
+      "contest_title": "Weekly Contest 412",
+      "position": 2,
+      "problem_slug": "count-almost-equal-pairs-i",
+      "question_title": "Count Almost Equal Pairs I"
+    },
+    {
+      "contest_slug": "weekly-contest-412",
+      "contest_title": "Weekly Contest 412",
+      "position": 3,
+      "problem_slug": "final-array-state-after-k-multiplication-operations-ii",
+      "question_title": "Final Array State After K Multiplication Operations II"
+    },
+    {
+      "contest_slug": "weekly-contest-412",
+      "contest_title": "Weekly Contest 412",
+      "position": 4,
+      "problem_slug": "count-almost-equal-pairs-ii",
+      "question_title": "Count Almost Equal Pairs II"
+    },
+    {
+      "contest_slug": "weekly-contest-411",
+      "contest_title": "Weekly Contest 411",
+      "position": 1,
+      "problem_slug": "count-substrings-that-satisfy-k-constraint-i",
+      "question_title": "Count Substrings That Satisfy K-Constraint I"
+    },
+    {
+      "contest_slug": "weekly-contest-411",
+      "contest_title": "Weekly Contest 411",
+      "position": 2,
+      "problem_slug": "maximum-energy-boost-from-two-drinks",
+      "question_title": "Maximum Energy Boost From Two Drinks"
+    },
+    {
+      "contest_slug": "weekly-contest-411",
+      "contest_title": "Weekly Contest 411",
+      "position": 3,
+      "problem_slug": "find-the-largest-palindrome-divisible-by-k",
+      "question_title": "Find the Largest Palindrome Divisible by K"
+    },
+    {
+      "contest_slug": "weekly-contest-411",
+      "contest_title": "Weekly Contest 411",
+      "position": 4,
+      "problem_slug": "count-substrings-that-satisfy-k-constraint-ii",
+      "question_title": "Count Substrings That Satisfy K-Constraint II"
+    },
+    {
+      "contest_slug": "biweekly-contest-137",
+      "contest_title": "Biweekly Contest 137",
+      "position": 1,
+      "problem_slug": "find-the-power-of-k-size-subarrays-i",
+      "question_title": "Find the Power of K-Size Subarrays I"
+    },
+    {
+      "contest_slug": "biweekly-contest-137",
+      "contest_title": "Biweekly Contest 137",
+      "position": 2,
+      "problem_slug": "find-the-power-of-k-size-subarrays-ii",
+      "question_title": "Find the Power of K-Size Subarrays II"
+    },
+    {
+      "contest_slug": "biweekly-contest-137",
+      "contest_title": "Biweekly Contest 137",
+      "position": 3,
+      "problem_slug": "maximum-value-sum-by-placing-three-rooks-i",
+      "question_title": "Maximum Value Sum by Placing Three Rooks I"
+    },
+    {
+      "contest_slug": "biweekly-contest-137",
+      "contest_title": "Biweekly Contest 137",
+      "position": 4,
+      "problem_slug": "maximum-value-sum-by-placing-three-rooks-ii",
+      "question_title": "Maximum Value Sum by Placing Three Rooks II"
+    },
+    {
+      "contest_slug": "weekly-contest-410",
+      "contest_title": "Weekly Contest 410",
+      "position": 1,
+      "problem_slug": "snake-in-matrix",
+      "question_title": "Snake in Matrix"
+    },
+    {
+      "contest_slug": "weekly-contest-410",
+      "contest_title": "Weekly Contest 410",
+      "position": 2,
+      "problem_slug": "count-the-number-of-good-nodes",
+      "question_title": "Count the Number of Good Nodes"
+    },
+    {
+      "contest_slug": "weekly-contest-410",
+      "contest_title": "Weekly Contest 410",
+      "position": 3,
+      "problem_slug": "find-the-count-of-monotonic-pairs-i",
+      "question_title": "Find the Count of Monotonic Pairs I"
+    },
+    {
+      "contest_slug": "weekly-contest-410",
+      "contest_title": "Weekly Contest 410",
+      "position": 4,
+      "problem_slug": "find-the-count-of-monotonic-pairs-ii",
+      "question_title": "Find the Count of Monotonic Pairs II"
+    },
+    {
+      "contest_slug": "weekly-contest-409",
+      "contest_title": "Weekly Contest 409",
+      "position": 1,
+      "problem_slug": "design-neighbor-sum-service",
+      "question_title": "Design Neighbor Sum Service"
+    },
+    {
+      "contest_slug": "weekly-contest-409",
+      "contest_title": "Weekly Contest 409",
+      "position": 2,
+      "problem_slug": "shortest-distance-after-road-addition-queries-i",
+      "question_title": "Shortest Distance After Road Addition Queries I"
+    },
+    {
+      "contest_slug": "weekly-contest-409",
+      "contest_title": "Weekly Contest 409",
+      "position": 3,
+      "problem_slug": "shortest-distance-after-road-addition-queries-ii",
+      "question_title": "Shortest Distance After Road Addition Queries II"
+    },
+    {
+      "contest_slug": "weekly-contest-409",
+      "contest_title": "Weekly Contest 409",
+      "position": 4,
+      "problem_slug": "alternating-groups-iii",
+      "question_title": "Alternating Groups III"
+    },
+    {
+      "contest_slug": "biweekly-contest-136",
+      "contest_title": "Biweekly Contest 136",
+      "position": 1,
+      "problem_slug": "find-the-number-of-winning-players",
+      "question_title": "Find the Number of Winning Players"
+    },
+    {
+      "contest_slug": "biweekly-contest-136",
+      "contest_title": "Biweekly Contest 136",
+      "position": 2,
+      "problem_slug": "minimum-number-of-flips-to-make-binary-grid-palindromic-i",
+      "question_title": "Minimum Number of Flips to Make Binary Grid Palindromic I"
+    },
+    {
+      "contest_slug": "biweekly-contest-136",
+      "contest_title": "Biweekly Contest 136",
+      "position": 3,
+      "problem_slug": "minimum-number-of-flips-to-make-binary-grid-palindromic-ii",
+      "question_title": "Minimum Number of Flips to Make Binary Grid Palindromic II"
+    },
+    {
+      "contest_slug": "biweekly-contest-136",
+      "contest_title": "Biweekly Contest 136",
+      "position": 4,
+      "problem_slug": "time-taken-to-mark-all-nodes",
+      "question_title": "Time Taken to Mark All Nodes"
+    },
+    {
+      "contest_slug": "weekly-contest-408",
+      "contest_title": "Weekly Contest 408",
+      "position": 1,
+      "problem_slug": "find-if-digit-game-can-be-won",
+      "question_title": "Find if Digit Game Can Be Won"
+    },
+    {
+      "contest_slug": "weekly-contest-408",
+      "contest_title": "Weekly Contest 408",
+      "position": 2,
+      "problem_slug": "find-the-count-of-numbers-which-are-not-special",
+      "question_title": "Find the Count of Numbers Which Are Not Special"
+    },
+    {
+      "contest_slug": "weekly-contest-408",
+      "contest_title": "Weekly Contest 408",
+      "position": 3,
+      "problem_slug": "count-the-number-of-substrings-with-dominant-ones",
+      "question_title": "Count the Number of Substrings With Dominant Ones"
+    },
+    {
+      "contest_slug": "weekly-contest-408",
+      "contest_title": "Weekly Contest 408",
+      "position": 4,
+      "problem_slug": "check-if-the-rectangle-corner-is-reachable",
+      "question_title": "Check if the Rectangle Corner Is Reachable"
+    },
+    {
+      "contest_slug": "weekly-contest-407",
+      "contest_title": "Weekly Contest 407",
+      "position": 1,
+      "problem_slug": "number-of-bit-changes-to-make-two-integers-equal",
+      "question_title": "Number of Bit Changes to Make Two Integers Equal"
+    },
+    {
+      "contest_slug": "weekly-contest-407",
+      "contest_title": "Weekly Contest 407",
+      "position": 2,
+      "problem_slug": "vowels-game-in-a-string",
+      "question_title": "Vowels Game in a String"
+    },
+    {
+      "contest_slug": "weekly-contest-407",
+      "contest_title": "Weekly Contest 407",
+      "position": 3,
+      "problem_slug": "maximum-number-of-operations-to-move-ones-to-the-end",
+      "question_title": "Maximum Number of Operations to Move Ones to the End"
+    },
+    {
+      "contest_slug": "weekly-contest-407",
+      "contest_title": "Weekly Contest 407",
+      "position": 4,
+      "problem_slug": "minimum-operations-to-make-array-equal-to-target",
+      "question_title": "Minimum Operations to Make Array Equal to Target"
+    },
+    {
+      "contest_slug": "biweekly-contest-135",
+      "contest_title": "Biweekly Contest 135",
+      "position": 1,
+      "problem_slug": "find-the-winning-player-in-coin-game",
+      "question_title": "Find the Winning Player in Coin Game"
+    },
+    {
+      "contest_slug": "biweekly-contest-135",
+      "contest_title": "Biweekly Contest 135",
+      "position": 2,
+      "problem_slug": "minimum-length-of-string-after-operations",
+      "question_title": "Minimum Length of String After Operations"
+    },
+    {
+      "contest_slug": "biweekly-contest-135",
+      "contest_title": "Biweekly Contest 135",
+      "position": 3,
+      "problem_slug": "minimum-array-changes-to-make-differences-equal",
+      "question_title": "Minimum Array Changes to Make Differences Equal"
+    },
+    {
+      "contest_slug": "biweekly-contest-135",
+      "contest_title": "Biweekly Contest 135",
+      "position": 4,
+      "problem_slug": "maximum-score-from-grid-operations",
+      "question_title": "Maximum Score From Grid Operations"
+    },
+    {
+      "contest_slug": "weekly-contest-406",
+      "contest_title": "Weekly Contest 406",
+      "position": 1,
+      "problem_slug": "lexicographically-smallest-string-after-a-swap",
+      "question_title": "Lexicographically Smallest String After a Swap"
+    },
+    {
+      "contest_slug": "weekly-contest-406",
+      "contest_title": "Weekly Contest 406",
+      "position": 2,
+      "problem_slug": "delete-nodes-from-linked-list-present-in-array",
+      "question_title": "Delete Nodes From Linked List Present in Array"
+    },
+    {
+      "contest_slug": "weekly-contest-406",
+      "contest_title": "Weekly Contest 406",
+      "position": 3,
+      "problem_slug": "minimum-cost-for-cutting-cake-i",
+      "question_title": "Minimum Cost for Cutting Cake I"
+    },
+    {
+      "contest_slug": "weekly-contest-406",
+      "contest_title": "Weekly Contest 406",
+      "position": 4,
+      "problem_slug": "minimum-cost-for-cutting-cake-ii",
+      "question_title": "Minimum Cost for Cutting Cake II"
+    },
+    {
+      "contest_slug": "weekly-contest-405",
+      "contest_title": "Weekly Contest 405",
+      "position": 1,
+      "problem_slug": "find-the-encrypted-string",
+      "question_title": "Find the Encrypted String"
+    },
+    {
+      "contest_slug": "weekly-contest-405",
+      "contest_title": "Weekly Contest 405",
+      "position": 2,
+      "problem_slug": "generate-binary-strings-without-adjacent-zeros",
+      "question_title": "Generate Binary Strings Without Adjacent Zeros"
+    },
+    {
+      "contest_slug": "weekly-contest-405",
+      "contest_title": "Weekly Contest 405",
+      "position": 3,
+      "problem_slug": "count-submatrices-with-equal-frequency-of-x-and-y",
+      "question_title": "Count Submatrices With Equal Frequency of X and Y"
+    },
+    {
+      "contest_slug": "weekly-contest-405",
+      "contest_title": "Weekly Contest 405",
+      "position": 4,
+      "problem_slug": "construct-string-with-minimum-cost",
+      "question_title": "Construct String with Minimum Cost"
+    },
+    {
+      "contest_slug": "biweekly-contest-134",
+      "contest_title": "Biweekly Contest 134",
+      "position": 1,
+      "problem_slug": "alternating-groups-i",
+      "question_title": "Alternating Groups I"
+    },
+    {
+      "contest_slug": "biweekly-contest-134",
+      "contest_title": "Biweekly Contest 134",
+      "position": 2,
+      "problem_slug": "maximum-points-after-enemy-battles",
+      "question_title": "Maximum Points After Enemy Battles"
+    },
+    {
+      "contest_slug": "biweekly-contest-134",
+      "contest_title": "Biweekly Contest 134",
+      "position": 3,
+      "problem_slug": "alternating-groups-ii",
+      "question_title": "Alternating Groups II"
+    },
+    {
+      "contest_slug": "biweekly-contest-134",
+      "contest_title": "Biweekly Contest 134",
+      "position": 4,
+      "problem_slug": "number-of-subarrays-with-and-value-of-k",
+      "question_title": "Number of Subarrays With AND Value of K"
+    },
+    {
+      "contest_slug": "weekly-contest-404",
+      "contest_title": "Weekly Contest 404",
+      "position": 1,
+      "problem_slug": "maximum-height-of-a-triangle",
+      "question_title": "Maximum Height of a Triangle"
+    },
+    {
+      "contest_slug": "weekly-contest-404",
+      "contest_title": "Weekly Contest 404",
+      "position": 2,
+      "problem_slug": "find-the-maximum-length-of-valid-subsequence-i",
+      "question_title": "Find the Maximum Length of Valid Subsequence I"
+    },
+    {
+      "contest_slug": "weekly-contest-404",
+      "contest_title": "Weekly Contest 404",
+      "position": 3,
+      "problem_slug": "find-the-maximum-length-of-valid-subsequence-ii",
+      "question_title": "Find the Maximum Length of Valid Subsequence II"
+    },
+    {
+      "contest_slug": "weekly-contest-404",
+      "contest_title": "Weekly Contest 404",
+      "position": 4,
+      "problem_slug": "find-minimum-diameter-after-merging-two-trees",
+      "question_title": "Find Minimum Diameter After Merging Two Trees"
+    },
+    {
+      "contest_slug": "weekly-contest-403",
+      "contest_title": "Weekly Contest 403",
+      "position": 1,
+      "problem_slug": "minimum-average-of-smallest-and-largest-elements",
+      "question_title": "Minimum Average of Smallest and Largest Elements"
+    },
+    {
+      "contest_slug": "weekly-contest-403",
+      "contest_title": "Weekly Contest 403",
+      "position": 2,
+      "problem_slug": "find-the-minimum-area-to-cover-all-ones-i",
+      "question_title": "Find the Minimum Area to Cover All Ones I"
+    },
+    {
+      "contest_slug": "weekly-contest-403",
+      "contest_title": "Weekly Contest 403",
+      "position": 3,
+      "problem_slug": "maximize-total-cost-of-alternating-subarrays",
+      "question_title": "Maximize Total Cost of Alternating Subarrays"
+    },
+    {
+      "contest_slug": "weekly-contest-403",
+      "contest_title": "Weekly Contest 403",
+      "position": 4,
+      "problem_slug": "find-the-minimum-area-to-cover-all-ones-ii",
+      "question_title": "Find the Minimum Area to Cover All Ones II"
+    },
+    {
+      "contest_slug": "biweekly-contest-133",
+      "contest_title": "Biweekly Contest 133",
+      "position": 1,
+      "problem_slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
+      "question_title": "Find Minimum Operations to Make All Elements Divisible by Three"
+    },
+    {
+      "contest_slug": "biweekly-contest-133",
+      "contest_title": "Biweekly Contest 133",
+      "position": 2,
+      "problem_slug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+      "question_title": "Minimum Operations to Make Binary Array Elements Equal to One I"
+    },
+    {
+      "contest_slug": "biweekly-contest-133",
+      "contest_title": "Biweekly Contest 133",
+      "position": 3,
+      "problem_slug": "minimum-operations-to-make-binary-array-elements-equal-to-one-ii",
+      "question_title": "Minimum Operations to Make Binary Array Elements Equal to One II"
+    },
+    {
+      "contest_slug": "biweekly-contest-133",
+      "contest_title": "Biweekly Contest 133",
+      "position": 4,
+      "problem_slug": "count-the-number-of-inversions",
+      "question_title": "Count the Number of Inversions"
+    },
+    {
+      "contest_slug": "weekly-contest-402",
+      "contest_title": "Weekly Contest 402",
+      "position": 1,
+      "problem_slug": "count-pairs-that-form-a-complete-day-i",
+      "question_title": "Count Pairs That Form a Complete Day I"
+    },
+    {
+      "contest_slug": "weekly-contest-402",
+      "contest_title": "Weekly Contest 402",
+      "position": 2,
+      "problem_slug": "count-pairs-that-form-a-complete-day-ii",
+      "question_title": "Count Pairs That Form a Complete Day II"
+    },
+    {
+      "contest_slug": "weekly-contest-402",
+      "contest_title": "Weekly Contest 402",
+      "position": 3,
+      "problem_slug": "maximum-total-damage-with-spell-casting",
+      "question_title": "Maximum Total Damage With Spell Casting"
+    },
+    {
+      "contest_slug": "weekly-contest-402",
+      "contest_title": "Weekly Contest 402",
+      "position": 4,
+      "problem_slug": "peaks-in-array",
+      "question_title": "Peaks in Array"
+    },
+    {
+      "contest_slug": "weekly-contest-401",
+      "contest_title": "Weekly Contest 401",
+      "position": 1,
+      "problem_slug": "find-the-child-who-has-the-ball-after-k-seconds",
+      "question_title": "Find the Child Who Has the Ball After K Seconds"
+    },
+    {
+      "contest_slug": "weekly-contest-401",
+      "contest_title": "Weekly Contest 401",
+      "position": 2,
+      "problem_slug": "find-the-n-th-value-after-k-seconds",
+      "question_title": "Find the N-th Value After K Seconds"
+    },
+    {
+      "contest_slug": "weekly-contest-401",
+      "contest_title": "Weekly Contest 401",
+      "position": 3,
+      "problem_slug": "maximum-total-reward-using-operations-i",
+      "question_title": "Maximum Total Reward Using Operations I"
+    },
+    {
+      "contest_slug": "weekly-contest-401",
+      "contest_title": "Weekly Contest 401",
+      "position": 4,
+      "problem_slug": "maximum-total-reward-using-operations-ii",
+      "question_title": "Maximum Total Reward Using Operations II"
+    },
+    {
+      "contest_slug": "biweekly-contest-132",
+      "contest_title": "Biweekly Contest 132",
+      "position": 1,
+      "problem_slug": "clear-digits",
+      "question_title": "Clear Digits"
+    },
+    {
+      "contest_slug": "biweekly-contest-132",
+      "contest_title": "Biweekly Contest 132",
+      "position": 2,
+      "problem_slug": "find-the-first-player-to-win-k-games-in-a-row",
+      "question_title": "Find The First Player to win K Games in a Row"
+    },
+    {
+      "contest_slug": "biweekly-contest-132",
+      "contest_title": "Biweekly Contest 132",
+      "position": 3,
+      "problem_slug": "find-the-maximum-length-of-a-good-subsequence-i",
+      "question_title": "Find the Maximum Length of a Good Subsequence I"
+    },
+    {
+      "contest_slug": "biweekly-contest-132",
+      "contest_title": "Biweekly Contest 132",
+      "position": 4,
+      "problem_slug": "find-the-maximum-length-of-a-good-subsequence-ii",
+      "question_title": "Find the Maximum Length of a Good Subsequence II"
+    },
+    {
+      "contest_slug": "weekly-contest-400",
+      "contest_title": "Weekly Contest 400",
+      "position": 1,
+      "problem_slug": "minimum-number-of-chairs-in-a-waiting-room",
+      "question_title": "Minimum Number of Chairs in a Waiting Room"
+    },
+    {
+      "contest_slug": "weekly-contest-400",
+      "contest_title": "Weekly Contest 400",
+      "position": 2,
+      "problem_slug": "count-days-without-meetings",
+      "question_title": "Count Days Without Meetings"
+    },
+    {
+      "contest_slug": "weekly-contest-400",
+      "contest_title": "Weekly Contest 400",
+      "position": 3,
+      "problem_slug": "lexicographically-minimum-string-after-removing-stars",
+      "question_title": "Lexicographically Minimum String After Removing Stars"
+    },
+    {
+      "contest_slug": "weekly-contest-400",
+      "contest_title": "Weekly Contest 400",
+      "position": 4,
+      "problem_slug": "find-subarray-with-bitwise-or-closest-to-k",
+      "question_title": "Find Subarray With Bitwise OR Closest to K"
+    },
+    {
+      "contest_slug": "weekly-contest-399",
+      "contest_title": "Weekly Contest 399",
+      "position": 1,
+      "problem_slug": "find-the-number-of-good-pairs-i",
+      "question_title": "Find the Number of Good Pairs I"
+    },
+    {
+      "contest_slug": "weekly-contest-399",
+      "contest_title": "Weekly Contest 399",
+      "position": 2,
+      "problem_slug": "string-compression-iii",
+      "question_title": "String Compression III"
+    },
+    {
+      "contest_slug": "weekly-contest-399",
+      "contest_title": "Weekly Contest 399",
+      "position": 3,
+      "problem_slug": "find-the-number-of-good-pairs-ii",
+      "question_title": "Find the Number of Good Pairs II"
+    },
+    {
+      "contest_slug": "weekly-contest-399",
+      "contest_title": "Weekly Contest 399",
+      "position": 4,
+      "problem_slug": "maximum-sum-of-subsequence-with-non-adjacent-elements",
+      "question_title": "Maximum Sum of Subsequence With Non-adjacent Elements"
+    },
+    {
+      "contest_slug": "biweekly-contest-131",
+      "contest_title": "Biweekly Contest 131",
+      "position": 1,
+      "problem_slug": "find-the-xor-of-numbers-which-appear-twice",
+      "question_title": "Find the XOR of Numbers Which Appear Twice"
+    },
+    {
+      "contest_slug": "biweekly-contest-131",
+      "contest_title": "Biweekly Contest 131",
+      "position": 2,
+      "problem_slug": "find-occurrences-of-an-element-in-an-array",
+      "question_title": "Find Occurrences of an Element in an Array"
+    },
+    {
+      "contest_slug": "biweekly-contest-131",
+      "contest_title": "Biweekly Contest 131",
+      "position": 3,
+      "problem_slug": "find-the-number-of-distinct-colors-among-the-balls",
+      "question_title": "Find the Number of Distinct Colors Among the Balls"
+    },
+    {
+      "contest_slug": "biweekly-contest-131",
+      "contest_title": "Biweekly Contest 131",
+      "position": 4,
+      "problem_slug": "block-placement-queries",
+      "question_title": "Block Placement Queries"
+    },
+    {
+      "contest_slug": "weekly-contest-398",
+      "contest_title": "Weekly Contest 398",
+      "position": 1,
+      "problem_slug": "special-array-i",
+      "question_title": "Special Array I"
+    },
+    {
+      "contest_slug": "weekly-contest-398",
+      "contest_title": "Weekly Contest 398",
+      "position": 2,
+      "problem_slug": "special-array-ii",
+      "question_title": "Special Array II"
+    },
+    {
+      "contest_slug": "weekly-contest-398",
+      "contest_title": "Weekly Contest 398",
+      "position": 3,
+      "problem_slug": "sum-of-digit-differences-of-all-pairs",
+      "question_title": "Sum of Digit Differences of All Pairs"
+    },
+    {
+      "contest_slug": "weekly-contest-398",
+      "contest_title": "Weekly Contest 398",
+      "position": 4,
+      "problem_slug": "find-number-of-ways-to-reach-the-k-th-stair",
+      "question_title": "Find Number of Ways to Reach the K-th Stair"
+    },
+    {
+      "contest_slug": "weekly-contest-397",
+      "contest_title": "Weekly Contest 397",
+      "position": 1,
+      "problem_slug": "permutation-difference-between-two-strings",
+      "question_title": "Permutation Difference between Two Strings"
+    },
+    {
+      "contest_slug": "weekly-contest-397",
+      "contest_title": "Weekly Contest 397",
+      "position": 2,
+      "problem_slug": "taking-maximum-energy-from-the-mystic-dungeon",
+      "question_title": "Taking Maximum Energy From the Mystic Dungeon"
+    },
+    {
+      "contest_slug": "weekly-contest-397",
+      "contest_title": "Weekly Contest 397",
+      "position": 3,
+      "problem_slug": "maximum-difference-score-in-a-grid",
+      "question_title": "Maximum Difference Score in a Grid"
+    },
+    {
+      "contest_slug": "weekly-contest-397",
+      "contest_title": "Weekly Contest 397",
+      "position": 4,
+      "problem_slug": "find-the-minimum-cost-array-permutation",
+      "question_title": "Find the Minimum Cost Array Permutation"
+    },
+    {
+      "contest_slug": "biweekly-contest-130",
+      "contest_title": "Biweekly Contest 130",
+      "position": 1,
+      "problem_slug": "check-if-grid-satisfies-conditions",
+      "question_title": "Check if Grid Satisfies Conditions"
+    },
+    {
+      "contest_slug": "biweekly-contest-130",
+      "contest_title": "Biweekly Contest 130",
+      "position": 2,
+      "problem_slug": "maximum-points-inside-the-square",
+      "question_title": "Maximum Points Inside the Square"
+    },
+    {
+      "contest_slug": "biweekly-contest-130",
+      "contest_title": "Biweekly Contest 130",
+      "position": 3,
+      "problem_slug": "minimum-substring-partition-of-equal-character-frequency",
+      "question_title": "Minimum Substring Partition of Equal Character Frequency"
+    },
+    {
+      "contest_slug": "biweekly-contest-130",
+      "contest_title": "Biweekly Contest 130",
+      "position": 4,
+      "problem_slug": "find-products-of-elements-of-big-array",
+      "question_title": "Find Products of Elements of Big Array"
+    },
+    {
+      "contest_slug": "weekly-contest-396",
+      "contest_title": "Weekly Contest 396",
+      "position": 1,
+      "problem_slug": "valid-word",
+      "question_title": "Valid Word"
+    },
+    {
+      "contest_slug": "weekly-contest-396",
+      "contest_title": "Weekly Contest 396",
+      "position": 2,
+      "problem_slug": "minimum-number-of-operations-to-make-word-k-periodic",
+      "question_title": "Minimum Number of Operations to Make Word K-Periodic"
+    },
+    {
+      "contest_slug": "weekly-contest-396",
+      "contest_title": "Weekly Contest 396",
+      "position": 3,
+      "problem_slug": "minimum-length-of-anagram-concatenation",
+      "question_title": "Minimum Length of Anagram Concatenation"
+    },
+    {
+      "contest_slug": "weekly-contest-396",
+      "contest_title": "Weekly Contest 396",
+      "position": 4,
+      "problem_slug": "minimum-cost-to-equalize-array",
+      "question_title": "Minimum Cost to Equalize Array"
+    },
+    {
+      "contest_slug": "weekly-contest-395",
+      "contest_title": "Weekly Contest 395",
+      "position": 1,
+      "problem_slug": "find-the-integer-added-to-array-i",
+      "question_title": "Find the Integer Added to Array I"
+    },
+    {
+      "contest_slug": "weekly-contest-395",
+      "contest_title": "Weekly Contest 395",
+      "position": 2,
+      "problem_slug": "find-the-integer-added-to-array-ii",
+      "question_title": "Find the Integer Added to Array II"
+    },
+    {
+      "contest_slug": "weekly-contest-395",
+      "contest_title": "Weekly Contest 395",
+      "position": 3,
+      "problem_slug": "minimum-array-end",
+      "question_title": "Minimum Array End"
+    },
+    {
+      "contest_slug": "weekly-contest-395",
+      "contest_title": "Weekly Contest 395",
+      "position": 4,
+      "problem_slug": "find-the-median-of-the-uniqueness-array",
+      "question_title": "Find the Median of the Uniqueness Array"
+    },
+    {
+      "contest_slug": "biweekly-contest-129",
+      "contest_title": "Biweekly Contest 129",
+      "position": 1,
+      "problem_slug": "make-a-square-with-the-same-color",
+      "question_title": "Make a Square with the Same Color"
+    },
+    {
+      "contest_slug": "biweekly-contest-129",
+      "contest_title": "Biweekly Contest 129",
+      "position": 2,
+      "problem_slug": "right-triangles",
+      "question_title": "Right Triangles"
+    },
+    {
+      "contest_slug": "biweekly-contest-129",
+      "contest_title": "Biweekly Contest 129",
+      "position": 3,
+      "problem_slug": "find-all-possible-stable-binary-arrays-i",
+      "question_title": "Find All Possible Stable Binary Arrays I"
+    },
+    {
+      "contest_slug": "biweekly-contest-129",
+      "contest_title": "Biweekly Contest 129",
+      "position": 4,
+      "problem_slug": "find-all-possible-stable-binary-arrays-ii",
+      "question_title": "Find All Possible Stable Binary Arrays II"
+    },
+    {
+      "contest_slug": "weekly-contest-394",
+      "contest_title": "Weekly Contest 394",
+      "position": 1,
+      "problem_slug": "count-the-number-of-special-characters-i",
+      "question_title": "Count the Number of Special Characters I"
+    },
+    {
+      "contest_slug": "weekly-contest-394",
+      "contest_title": "Weekly Contest 394",
+      "position": 2,
+      "problem_slug": "count-the-number-of-special-characters-ii",
+      "question_title": "Count the Number of Special Characters II"
+    },
+    {
+      "contest_slug": "weekly-contest-394",
+      "contest_title": "Weekly Contest 394",
+      "position": 3,
+      "problem_slug": "minimum-number-of-operations-to-satisfy-conditions",
+      "question_title": "Minimum Number of Operations to Satisfy Conditions"
+    },
+    {
+      "contest_slug": "weekly-contest-394",
+      "contest_title": "Weekly Contest 394",
+      "position": 4,
+      "problem_slug": "find-edges-in-shortest-paths",
+      "question_title": "Find Edges in Shortest Paths"
+    },
+    {
+      "contest_slug": "weekly-contest-393",
+      "contest_title": "Weekly Contest 393",
+      "position": 1,
+      "problem_slug": "latest-time-you-can-obtain-after-replacing-characters",
+      "question_title": "Latest Time You Can Obtain After Replacing Characters"
+    },
+    {
+      "contest_slug": "weekly-contest-393",
+      "contest_title": "Weekly Contest 393",
+      "position": 2,
+      "problem_slug": "maximum-prime-difference",
+      "question_title": "Maximum Prime Difference"
+    },
+    {
+      "contest_slug": "weekly-contest-393",
+      "contest_title": "Weekly Contest 393",
+      "position": 3,
+      "problem_slug": "kth-smallest-amount-with-single-denomination-combination",
+      "question_title": "Kth Smallest Amount With Single Denomination Combination"
+    },
+    {
+      "contest_slug": "weekly-contest-393",
+      "contest_title": "Weekly Contest 393",
+      "position": 4,
+      "problem_slug": "minimum-sum-of-values-by-dividing-array",
+      "question_title": "Minimum Sum of Values by Dividing Array"
+    },
+    {
+      "contest_slug": "biweekly-contest-128",
+      "contest_title": "Biweekly Contest 128",
+      "position": 1,
+      "problem_slug": "score-of-a-string",
+      "question_title": "Score of a String"
+    },
+    {
+      "contest_slug": "biweekly-contest-128",
+      "contest_title": "Biweekly Contest 128",
+      "position": 2,
+      "problem_slug": "minimum-rectangles-to-cover-points",
+      "question_title": "Minimum Rectangles to Cover Points"
+    },
+    {
+      "contest_slug": "biweekly-contest-128",
+      "contest_title": "Biweekly Contest 128",
+      "position": 3,
+      "problem_slug": "minimum-time-to-visit-disappearing-nodes",
+      "question_title": "Minimum Time to Visit Disappearing Nodes"
+    },
+    {
+      "contest_slug": "biweekly-contest-128",
+      "contest_title": "Biweekly Contest 128",
+      "position": 4,
+      "problem_slug": "find-the-number-of-subarrays-where-boundary-elements-are-maximum",
+      "question_title": "Find the Number of Subarrays Where Boundary Elements Are Maximum"
+    },
+    {
+      "contest_slug": "weekly-contest-392",
+      "contest_title": "Weekly Contest 392",
+      "position": 1,
+      "problem_slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
+      "question_title": "Longest Strictly Increasing or Strictly Decreasing Subarray"
+    },
+    {
+      "contest_slug": "weekly-contest-392",
+      "contest_title": "Weekly Contest 392",
+      "position": 2,
+      "problem_slug": "lexicographically-smallest-string-after-operations-with-constraint",
+      "question_title": "Lexicographically Smallest String After Operations With Constraint"
+    },
+    {
+      "contest_slug": "weekly-contest-392",
+      "contest_title": "Weekly Contest 392",
+      "position": 3,
+      "problem_slug": "minimum-operations-to-make-median-of-array-equal-to-k",
+      "question_title": "Minimum Operations to Make Median of Array Equal to K"
+    },
+    {
+      "contest_slug": "weekly-contest-392",
+      "contest_title": "Weekly Contest 392",
+      "position": 4,
+      "problem_slug": "minimum-cost-walk-in-weighted-graph",
+      "question_title": "Minimum Cost Walk in Weighted Graph"
+    },
+    {
+      "contest_slug": "weekly-contest-391",
+      "contest_title": "Weekly Contest 391",
+      "position": 1,
+      "problem_slug": "harshad-number",
+      "question_title": "Harshad Number"
+    },
+    {
+      "contest_slug": "weekly-contest-391",
+      "contest_title": "Weekly Contest 391",
+      "position": 2,
+      "problem_slug": "water-bottles-ii",
+      "question_title": "Water Bottles II"
+    },
+    {
+      "contest_slug": "weekly-contest-391",
+      "contest_title": "Weekly Contest 391",
+      "position": 3,
+      "problem_slug": "count-alternating-subarrays",
+      "question_title": "Count Alternating Subarrays"
+    },
+    {
+      "contest_slug": "weekly-contest-391",
+      "contest_title": "Weekly Contest 391",
+      "position": 4,
+      "problem_slug": "minimize-manhattan-distances",
+      "question_title": "Minimize Manhattan Distances"
+    },
+    {
+      "contest_slug": "biweekly-contest-127",
+      "contest_title": "Biweekly Contest 127",
+      "position": 1,
+      "problem_slug": "shortest-subarray-with-or-at-least-k-i",
+      "question_title": "Shortest Subarray With OR at Least K I"
+    },
+    {
+      "contest_slug": "biweekly-contest-127",
+      "contest_title": "Biweekly Contest 127",
+      "position": 2,
+      "problem_slug": "minimum-levels-to-gain-more-points",
+      "question_title": "Minimum Levels to Gain More Points"
+    },
+    {
+      "contest_slug": "biweekly-contest-127",
+      "contest_title": "Biweekly Contest 127",
+      "position": 3,
+      "problem_slug": "shortest-subarray-with-or-at-least-k-ii",
+      "question_title": "Shortest Subarray With OR at Least K II"
+    },
+    {
+      "contest_slug": "biweekly-contest-127",
+      "contest_title": "Biweekly Contest 127",
+      "position": 4,
+      "problem_slug": "find-the-sum-of-subsequence-powers",
+      "question_title": "Find the Sum of Subsequence Powers"
+    },
+    {
+      "contest_slug": "weekly-contest-390",
+      "contest_title": "Weekly Contest 390",
+      "position": 1,
+      "problem_slug": "maximum-length-substring-with-two-occurrences",
+      "question_title": "Maximum Length Substring With Two Occurrences"
+    },
+    {
+      "contest_slug": "weekly-contest-390",
+      "contest_title": "Weekly Contest 390",
+      "position": 2,
+      "problem_slug": "apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k",
+      "question_title": "Apply Operations to Make Sum of Array Greater Than or Equal to k"
+    },
+    {
+      "contest_slug": "weekly-contest-390",
+      "contest_title": "Weekly Contest 390",
+      "position": 3,
+      "problem_slug": "most-frequent-ids",
+      "question_title": "Most Frequent IDs"
+    },
+    {
+      "contest_slug": "weekly-contest-390",
+      "contest_title": "Weekly Contest 390",
+      "position": 4,
+      "problem_slug": "longest-common-suffix-queries",
+      "question_title": "Longest Common Suffix Queries"
+    },
+    {
+      "contest_slug": "weekly-contest-389",
+      "contest_title": "Weekly Contest 389",
+      "position": 1,
+      "problem_slug": "existence-of-a-substring-in-a-string-and-its-reverse",
+      "question_title": "Existence of a Substring in a String and Its Reverse"
+    },
+    {
+      "contest_slug": "weekly-contest-389",
+      "contest_title": "Weekly Contest 389",
+      "position": 2,
+      "problem_slug": "count-substrings-starting-and-ending-with-given-character",
+      "question_title": "Count Substrings Starting and Ending with Given Character"
+    },
+    {
+      "contest_slug": "weekly-contest-389",
+      "contest_title": "Weekly Contest 389",
+      "position": 3,
+      "problem_slug": "minimum-deletions-to-make-string-k-special",
+      "question_title": "Minimum Deletions to Make String K-Special"
+    },
+    {
+      "contest_slug": "weekly-contest-389",
+      "contest_title": "Weekly Contest 389",
+      "position": 4,
+      "problem_slug": "minimum-moves-to-pick-k-ones",
+      "question_title": "Minimum Moves to Pick K Ones"
+    },
+    {
+      "contest_slug": "biweekly-contest-126",
+      "contest_title": "Biweekly Contest 126",
+      "position": 1,
+      "problem_slug": "find-the-sum-of-encrypted-integers",
+      "question_title": "Find the Sum of Encrypted Integers"
+    },
+    {
+      "contest_slug": "biweekly-contest-126",
+      "contest_title": "Biweekly Contest 126",
+      "position": 2,
+      "problem_slug": "mark-elements-on-array-by-performing-queries",
+      "question_title": "Mark Elements on Array by Performing Queries"
+    },
+    {
+      "contest_slug": "biweekly-contest-126",
+      "contest_title": "Biweekly Contest 126",
+      "position": 3,
+      "problem_slug": "replace-question-marks-in-string-to-minimize-its-value",
+      "question_title": "Replace Question Marks in String to Minimize Its Value"
+    },
+    {
+      "contest_slug": "biweekly-contest-126",
+      "contest_title": "Biweekly Contest 126",
+      "position": 4,
+      "problem_slug": "find-the-sum-of-the-power-of-all-subsequences",
+      "question_title": "Find the Sum of the Power of All Subsequences"
+    },
+    {
+      "contest_slug": "weekly-contest-388",
+      "contest_title": "Weekly Contest 388",
+      "position": 1,
+      "problem_slug": "apple-redistribution-into-boxes",
+      "question_title": "Apple Redistribution into Boxes"
+    },
+    {
+      "contest_slug": "weekly-contest-388",
+      "contest_title": "Weekly Contest 388",
+      "position": 2,
+      "problem_slug": "maximize-happiness-of-selected-children",
+      "question_title": "Maximize Happiness of Selected Children"
+    },
+    {
+      "contest_slug": "weekly-contest-388",
+      "contest_title": "Weekly Contest 388",
+      "position": 3,
+      "problem_slug": "shortest-uncommon-substring-in-an-array",
+      "question_title": "Shortest Uncommon Substring in an Array"
+    },
+    {
+      "contest_slug": "weekly-contest-388",
+      "contest_title": "Weekly Contest 388",
+      "position": 4,
+      "problem_slug": "maximum-strength-of-k-disjoint-subarrays",
+      "question_title": "Maximum Strength of K Disjoint Subarrays"
+    },
+    {
+      "contest_slug": "weekly-contest-387",
+      "contest_title": "Weekly Contest 387",
+      "position": 1,
+      "problem_slug": "distribute-elements-into-two-arrays-i",
+      "question_title": "Distribute Elements Into Two Arrays I"
+    },
+    {
+      "contest_slug": "weekly-contest-387",
+      "contest_title": "Weekly Contest 387",
+      "position": 2,
+      "problem_slug": "count-submatrices-with-top-left-element-and-sum-less-than-k",
+      "question_title": "Count Submatrices with Top-Left Element and Sum Less Than k"
+    },
+    {
+      "contest_slug": "weekly-contest-387",
+      "contest_title": "Weekly Contest 387",
+      "position": 3,
+      "problem_slug": "minimum-operations-to-write-the-letter-y-on-a-grid",
+      "question_title": "Minimum Operations to Write the Letter Y on a Grid"
+    },
+    {
+      "contest_slug": "weekly-contest-387",
+      "contest_title": "Weekly Contest 387",
+      "position": 4,
+      "problem_slug": "distribute-elements-into-two-arrays-ii",
+      "question_title": "Distribute Elements Into Two Arrays II"
+    },
+    {
+      "contest_slug": "biweekly-contest-125",
+      "contest_title": "Biweekly Contest 125",
+      "position": 1,
+      "problem_slug": "minimum-operations-to-exceed-threshold-value-i",
+      "question_title": "Minimum Operations to Exceed Threshold Value I"
+    },
+    {
+      "contest_slug": "biweekly-contest-125",
+      "contest_title": "Biweekly Contest 125",
+      "position": 2,
+      "problem_slug": "minimum-operations-to-exceed-threshold-value-ii",
+      "question_title": "Minimum Operations to Exceed Threshold Value II"
+    },
+    {
+      "contest_slug": "biweekly-contest-125",
+      "contest_title": "Biweekly Contest 125",
+      "position": 3,
+      "problem_slug": "count-pairs-of-connectable-servers-in-a-weighted-tree-network",
+      "question_title": "Count Pairs of Connectable Servers in a Weighted Tree Network"
+    },
+    {
+      "contest_slug": "biweekly-contest-125",
+      "contest_title": "Biweekly Contest 125",
+      "position": 4,
+      "problem_slug": "find-the-maximum-sum-of-node-values",
+      "question_title": "Find the Maximum Sum of Node Values"
+    },
+    {
+      "contest_slug": "weekly-contest-386",
+      "contest_title": "Weekly Contest 386",
+      "position": 1,
+      "problem_slug": "split-the-array",
+      "question_title": "Split the Array"
+    },
+    {
+      "contest_slug": "weekly-contest-386",
+      "contest_title": "Weekly Contest 386",
+      "position": 2,
+      "problem_slug": "find-the-largest-area-of-square-inside-two-rectangles",
+      "question_title": "Find the Largest Area of Square Inside Two Rectangles"
+    },
+    {
+      "contest_slug": "weekly-contest-386",
+      "contest_title": "Weekly Contest 386",
+      "position": 3,
+      "problem_slug": "earliest-second-to-mark-indices-i",
+      "question_title": "Earliest Second to Mark Indices I"
+    },
+    {
+      "contest_slug": "weekly-contest-386",
+      "contest_title": "Weekly Contest 386",
+      "position": 4,
+      "problem_slug": "earliest-second-to-mark-indices-ii",
+      "question_title": "Earliest Second to Mark Indices II"
+    },
+    {
+      "contest_slug": "weekly-contest-385",
+      "contest_title": "Weekly Contest 385",
+      "position": 1,
+      "problem_slug": "count-prefix-and-suffix-pairs-i",
+      "question_title": "Count Prefix and Suffix Pairs I"
+    },
+    {
+      "contest_slug": "weekly-contest-385",
+      "contest_title": "Weekly Contest 385",
+      "position": 2,
+      "problem_slug": "find-the-length-of-the-longest-common-prefix",
+      "question_title": "Find the Length of the Longest Common Prefix"
+    },
+    {
+      "contest_slug": "weekly-contest-385",
+      "contest_title": "Weekly Contest 385",
+      "position": 3,
+      "problem_slug": "most-frequent-prime",
+      "question_title": "Most Frequent Prime"
+    },
+    {
+      "contest_slug": "weekly-contest-385",
+      "contest_title": "Weekly Contest 385",
+      "position": 4,
+      "problem_slug": "count-prefix-and-suffix-pairs-ii",
+      "question_title": "Count Prefix and Suffix Pairs II"
+    },
+    {
+      "contest_slug": "biweekly-contest-124",
+      "contest_title": "Biweekly Contest 124",
+      "position": 1,
+      "problem_slug": "maximum-number-of-operations-with-the-same-score-i",
+      "question_title": "Maximum Number of Operations With the Same Score I"
+    },
+    {
+      "contest_slug": "biweekly-contest-124",
+      "contest_title": "Biweekly Contest 124",
+      "position": 2,
+      "problem_slug": "apply-operations-to-make-string-empty",
+      "question_title": "Apply Operations to Make String Empty"
+    },
+    {
+      "contest_slug": "biweekly-contest-124",
+      "contest_title": "Biweekly Contest 124",
+      "position": 3,
+      "problem_slug": "maximum-number-of-operations-with-the-same-score-ii",
+      "question_title": "Maximum Number of Operations With the Same Score II"
+    },
+    {
+      "contest_slug": "biweekly-contest-124",
+      "contest_title": "Biweekly Contest 124",
+      "position": 4,
+      "problem_slug": "maximize-consecutive-elements-in-an-array-after-modification",
+      "question_title": "Maximize Consecutive Elements in an Array After Modification"
+    },
+    {
+      "contest_slug": "weekly-contest-384",
+      "contest_title": "Weekly Contest 384",
+      "position": 1,
+      "problem_slug": "modify-the-matrix",
+      "question_title": "Modify the Matrix"
+    },
+    {
+      "contest_slug": "weekly-contest-384",
+      "contest_title": "Weekly Contest 384",
+      "position": 2,
+      "problem_slug": "number-of-subarrays-that-match-a-pattern-i",
+      "question_title": "Number of Subarrays That Match a Pattern I"
+    },
+    {
+      "contest_slug": "weekly-contest-384",
+      "contest_title": "Weekly Contest 384",
+      "position": 3,
+      "problem_slug": "maximum-palindromes-after-operations",
+      "question_title": "Maximum Palindromes After Operations"
+    },
+    {
+      "contest_slug": "weekly-contest-384",
+      "contest_title": "Weekly Contest 384",
+      "position": 4,
+      "problem_slug": "number-of-subarrays-that-match-a-pattern-ii",
+      "question_title": "Number of Subarrays That Match a Pattern II"
+    },
+    {
+      "contest_slug": "weekly-contest-383",
+      "contest_title": "Weekly Contest 383",
+      "position": 1,
+      "problem_slug": "ant-on-the-boundary",
+      "question_title": "Ant on the Boundary"
+    },
+    {
+      "contest_slug": "weekly-contest-383",
+      "contest_title": "Weekly Contest 383",
+      "position": 2,
+      "problem_slug": "minimum-time-to-revert-word-to-initial-state-i",
+      "question_title": "Minimum Time to Revert Word to Initial State I"
+    },
+    {
+      "contest_slug": "weekly-contest-383",
+      "contest_title": "Weekly Contest 383",
+      "position": 3,
+      "problem_slug": "find-the-grid-of-region-average",
+      "question_title": "Find the Grid of Region Average"
+    },
+    {
+      "contest_slug": "weekly-contest-383",
+      "contest_title": "Weekly Contest 383",
+      "position": 4,
+      "problem_slug": "minimum-time-to-revert-word-to-initial-state-ii",
+      "question_title": "Minimum Time to Revert Word to Initial State II"
+    }
+  ],
+  "slug_info": {
+    "alternating-groups-i": {
+      "questionId": "3463",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Sliding Window"
+      ]
+    },
+    "alternating-groups-ii": {
+      "questionId": "3483",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Sliding Window"
+      ]
+    },
+    "alternating-groups-iii": {
+      "questionId": "3527",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Indexed Tree",
+        "Ordered Set"
+      ]
+    },
+    "ant-on-the-boundary": {
+      "questionId": "3311",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Simulation",
+        "Prefix Sum"
+      ]
+    },
+    "apple-redistribution-into-boxes": {
+      "questionId": "3334",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "apply-operations-to-make-string-empty": {
+      "questionId": "3308",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting"
+      ]
+    },
+    "apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k": {
+      "questionId": "3328",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Math",
+        "Greedy",
+        "Enumeration"
+      ]
+    },
+    "block-placement-queries": {
+      "questionId": "3435",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Binary Indexed Tree",
+        "Segment Tree",
+        "Ordered Set"
+      ]
+    },
+    "check-if-grid-satisfies-conditions": {
+      "questionId": "3415",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Matrix"
+      ]
+    },
+    "check-if-the-rectangle-corner-is-reachable": {
+      "questionId": "3478",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Geometry"
+      ]
+    },
+    "check-if-two-chessboard-squares-have-the-same-color": {
+      "questionId": "3553",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Math",
+        "String"
+      ]
+    },
+    "clear-digits": {
+      "questionId": "3447",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String",
+        "Stack",
+        "Simulation"
+      ]
+    },
+    "construct-string-with-minimum-cost": {
+      "questionId": "3482",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "String",
+        "Dynamic Programming",
+        "Suffix Array"
+      ]
+    },
+    "convert-date-to-binary": {
+      "questionId": "3567",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Math",
+        "String"
+      ]
+    },
+    "count-almost-equal-pairs-i": {
+      "questionId": "3534",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting",
+        "Enumeration"
+      ]
+    },
+    "count-almost-equal-pairs-ii": {
+      "questionId": "3544",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting",
+        "Enumeration"
+      ]
+    },
+    "count-alternating-subarrays": {
+      "questionId": "3374",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Math"
+      ]
+    },
+    "count-days-without-meetings": {
+      "questionId": "3430",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Sorting"
+      ]
+    },
+    "count-pairs-of-connectable-servers-in-a-weighted-tree-network": {
+      "questionId": "3326",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Tree",
+        "Depth-First Search"
+      ]
+    },
+    "count-pairs-that-form-a-complete-day-i": {
+      "questionId": "3421",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ]
+    },
+    "count-pairs-that-form-a-complete-day-ii": {
+      "questionId": "3418",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ]
+    },
+    "count-prefix-and-suffix-pairs-i": {
+      "questionId": "3309",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "String",
+        "Trie",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function"
+      ]
+    },
+    "count-prefix-and-suffix-pairs-ii": {
+      "questionId": "3305",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "String",
+        "Trie",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function",
+        "Z Algorithm"
+      ]
+    },
+    "count-submatrices-with-equal-frequency-of-x-and-y": {
+      "questionId": "3492",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Matrix",
+        "Prefix Sum"
+      ]
+    },
+    "count-submatrices-with-top-left-element-and-sum-less-than-k": {
+      "questionId": "3338",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Matrix",
+        "Prefix Sum"
+      ]
+    },
+    "count-substrings-starting-and-ending-with-given-character": {
+      "questionId": "3337",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Math",
+        "String",
+        "Counting"
+      ]
+    },
+    "count-substrings-that-can-be-rearranged-to-contain-a-string-i": {
+      "questionId": "3573",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "count-substrings-that-can-be-rearranged-to-contain-a-string-ii": {
+      "questionId": "3572",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "count-substrings-that-satisfy-k-constraint-i": {
+      "questionId": "3543",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "count-substrings-that-satisfy-k-constraint-ii": {
+      "questionId": "3546",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "String",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ]
+    },
+    "count-the-number-of-good-nodes": {
+      "questionId": "3486",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Tree",
+        "Depth-First Search"
+      ]
+    },
+    "count-the-number-of-inversions": {
+      "questionId": "3460",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "count-the-number-of-special-characters-i": {
+      "questionId": "3408",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Hash Table",
+        "String"
+      ]
+    },
+    "count-the-number-of-special-characters-ii": {
+      "questionId": "3405",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String"
+      ]
+    },
+    "count-the-number-of-substrings-with-dominant-ones": {
+      "questionId": "3479",
+      "difficulty": "Medium",
+      "topicTags": [
+        "String",
+        "Enumeration"
+      ]
+    },
+    "delete-nodes-from-linked-list-present-in-array": {
+      "questionId": "3501",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Linked List"
+      ]
+    },
+    "design-neighbor-sum-service": {
+      "questionId": "3516",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Design",
+        "Matrix",
+        "Simulation"
+      ]
+    },
+    "distribute-elements-into-two-arrays-i": {
+      "questionId": "3347",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Simulation"
+      ]
+    },
+    "distribute-elements-into-two-arrays-ii": {
+      "questionId": "3350",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Indexed Tree",
+        "Segment Tree",
+        "Simulation"
+      ]
+    },
+    "earliest-second-to-mark-indices-i": {
+      "questionId": "3292",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Binary Search"
+      ]
+    },
+    "earliest-second-to-mark-indices-ii": {
+      "questionId": "3289",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Greedy",
+        "Heap (Priority Queue)"
+      ]
+    },
+    "existence-of-a-substring-in-a-string-and-its-reverse": {
+      "questionId": "3353",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Hash Table",
+        "String"
+      ]
+    },
+    "final-array-state-after-k-multiplication-operations-i": {
+      "questionId": "3555",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Heap (Priority Queue)",
+        "Simulation"
+      ]
+    },
+    "final-array-state-after-k-multiplication-operations-ii": {
+      "questionId": "3556",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Heap (Priority Queue)",
+        "Simulation"
+      ]
+    },
+    "find-a-safe-walk-through-a-grid": {
+      "questionId": "3558",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Breadth-First Search",
+        "Graph Theory",
+        "Heap (Priority Queue)",
+        "Matrix",
+        "Shortest Path"
+      ]
+    },
+    "find-all-possible-stable-binary-arrays-i": {
+      "questionId": "3406",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Dynamic Programming",
+        "Prefix Sum"
+      ]
+    },
+    "find-all-possible-stable-binary-arrays-ii": {
+      "questionId": "3407",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Dynamic Programming",
+        "Prefix Sum"
+      ]
+    },
+    "find-edges-in-shortest-paths": {
+      "questionId": "3386",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Graph Theory",
+        "Heap (Priority Queue)",
+        "Shortest Path"
+      ]
+    },
+    "find-if-digit-game-can-be-won": {
+      "questionId": "3515",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Math"
+      ]
+    },
+    "find-indices-of-stable-mountains": {
+      "questionId": "3582",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array"
+      ]
+    },
+    "find-minimum-diameter-after-merging-two-trees": {
+      "questionId": "3439",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Graph Theory"
+      ]
+    },
+    "find-minimum-operations-to-make-all-elements-divisible-by-three": {
+      "questionId": "3476",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Math"
+      ]
+    },
+    "find-number-of-ways-to-reach-the-k-th-stair": {
+      "questionId": "3414",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Math",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Memoization",
+        "Combinatorics"
+      ]
+    },
+    "find-occurrences-of-an-element-in-an-array": {
+      "questionId": "3420",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table"
+      ]
+    },
+    "find-products-of-elements-of-big-array": {
+      "questionId": "3411",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Bit Manipulation"
+      ]
+    },
+    "find-subarray-with-bitwise-or-closest-to-k": {
+      "questionId": "3436",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Bit Manipulation",
+        "Segment Tree"
+      ]
+    },
+    "find-the-child-who-has-the-ball-after-k-seconds": {
+      "questionId": "3450",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Math",
+        "Simulation"
+      ]
+    },
+    "find-the-count-of-good-integers": {
+      "questionId": "3548",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Hash Table",
+        "Math",
+        "Combinatorics",
+        "Enumeration"
+      ]
+    },
+    "find-the-count-of-monotonic-pairs-i": {
+      "questionId": "3535",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics",
+        "Prefix Sum"
+      ]
+    },
+    "find-the-count-of-monotonic-pairs-ii": {
+      "questionId": "3536",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Dynamic Programming",
+        "Combinatorics",
+        "Prefix Sum"
+      ]
+    },
+    "find-the-count-of-numbers-which-are-not-special": {
+      "questionId": "3507",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Number Theory"
+      ]
+    },
+    "find-the-encrypted-string": {
+      "questionId": "3468",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String"
+      ]
+    },
+    "find-the-first-player-to-win-k-games-in-a-row": {
+      "questionId": "3413",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Simulation"
+      ]
+    },
+    "find-the-grid-of-region-average": {
+      "questionId": "3272",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Matrix"
+      ]
+    },
+    "find-the-integer-added-to-array-i": {
+      "questionId": "3397",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array"
+      ]
+    },
+    "find-the-integer-added-to-array-ii": {
+      "questionId": "3399",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Enumeration"
+      ]
+    },
+    "find-the-key-of-the-numbers": {
+      "questionId": "3568",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Math"
+      ]
+    },
+    "find-the-largest-area-of-square-inside-two-rectangles": {
+      "questionId": "3325",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Geometry"
+      ]
+    },
+    "find-the-largest-palindrome-divisible-by-k": {
+      "questionId": "3552",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Math",
+        "String",
+        "Dynamic Programming",
+        "Greedy",
+        "Number Theory"
+      ]
+    },
+    "find-the-length-of-the-longest-common-prefix": {
+      "questionId": "3329",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Trie"
+      ]
+    },
+    "find-the-maximum-length-of-a-good-subsequence-i": {
+      "questionId": "3456",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Dynamic Programming"
+      ]
+    },
+    "find-the-maximum-length-of-a-good-subsequence-ii": {
+      "questionId": "3452",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Dynamic Programming"
+      ]
+    },
+    "find-the-maximum-length-of-valid-subsequence-i": {
+      "questionId": "3490",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "find-the-maximum-length-of-valid-subsequence-ii": {
+      "questionId": "3491",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "find-the-maximum-sequence-value-of-array": {
+      "questionId": "3575",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation"
+      ]
+    },
+    "find-the-maximum-sum-of-node-values": {
+      "questionId": "3307",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy",
+        "Bit Manipulation",
+        "Tree",
+        "Sorting"
+      ]
+    },
+    "find-the-median-of-the-uniqueness-array": {
+      "questionId": "3362",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Binary Search",
+        "Sliding Window"
+      ]
+    },
+    "find-the-minimum-area-to-cover-all-ones-i": {
+      "questionId": "3461",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Matrix"
+      ]
+    },
+    "find-the-minimum-area-to-cover-all-ones-ii": {
+      "questionId": "3459",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Matrix",
+        "Enumeration"
+      ]
+    },
+    "find-the-minimum-cost-array-permutation": {
+      "questionId": "3431",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Bitmask"
+      ]
+    },
+    "find-the-n-th-value-after-k-seconds": {
+      "questionId": "3422",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Simulation",
+        "Combinatorics",
+        "Prefix Sum"
+      ]
+    },
+    "find-the-number-of-distinct-colors-among-the-balls": {
+      "questionId": "3434",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Simulation"
+      ]
+    },
+    "find-the-number-of-good-pairs-i": {
+      "questionId": "3446",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Hash Table"
+      ]
+    },
+    "find-the-number-of-good-pairs-ii": {
+      "questionId": "3444",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table"
+      ]
+    },
+    "find-the-number-of-subarrays-where-boundary-elements-are-maximum": {
+      "questionId": "3382",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Stack",
+        "Monotonic Stack"
+      ]
+    },
+    "find-the-number-of-winning-players": {
+      "questionId": "3519",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ]
+    },
+    "find-the-power-of-k-size-subarrays-i": {
+      "questionId": "3522",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Sliding Window"
+      ]
+    },
+    "find-the-power-of-k-size-subarrays-ii": {
+      "questionId": "3523",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Sliding Window"
+      ]
+    },
+    "find-the-sum-of-encrypted-integers": {
+      "questionId": "3367",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Math"
+      ]
+    },
+    "find-the-sum-of-subsequence-powers": {
+      "questionId": "3316",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Sorting"
+      ]
+    },
+    "find-the-sum-of-the-power-of-all-subsequences": {
+      "questionId": "3345",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Knapsack Problem",
+        "0-1 Knapsack"
+      ]
+    },
+    "find-the-winning-player-in-coin-game": {
+      "questionId": "3511",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Math",
+        "Simulation",
+        "Game Theory"
+      ]
+    },
+    "find-the-xor-of-numbers-which-appear-twice": {
+      "questionId": "3428",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Bit Manipulation"
+      ]
+    },
+    "generate-binary-strings-without-adjacent-zeros": {
+      "questionId": "3453",
+      "difficulty": "Medium",
+      "topicTags": [
+        "String",
+        "Backtracking",
+        "Bit Manipulation"
+      ]
+    },
+    "harshad-number": {
+      "questionId": "3371",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Math"
+      ]
+    },
+    "hash-divided-string": {
+      "questionId": "3540",
+      "difficulty": "Medium",
+      "topicTags": [
+        "String",
+        "Simulation"
+      ]
+    },
+    "k-th-nearest-obstacle-queries": {
+      "questionId": "3495",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Heap (Priority Queue)"
+      ]
+    },
+    "kth-smallest-amount-with-single-denomination-combination": {
+      "questionId": "3375",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Binary Search",
+        "Bit Manipulation",
+        "Combinatorics",
+        "Number Theory"
+      ]
+    },
+    "latest-time-you-can-obtain-after-replacing-characters": {
+      "questionId": "3361",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String",
+        "Enumeration"
+      ]
+    },
+    "length-of-the-longest-increasing-path": {
+      "questionId": "3571",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Sorting",
+        "Longest Increasing Subsequence"
+      ]
+    },
+    "lexicographically-minimum-string-after-removing-stars": {
+      "questionId": "3445",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Stack",
+        "Greedy",
+        "Heap (Priority Queue)"
+      ]
+    },
+    "lexicographically-smallest-string-after-a-swap": {
+      "questionId": "3484",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String",
+        "Greedy"
+      ]
+    },
+    "lexicographically-smallest-string-after-operations-with-constraint": {
+      "questionId": "3346",
+      "difficulty": "Medium",
+      "topicTags": [
+        "String",
+        "Greedy"
+      ]
+    },
+    "longest-common-suffix-queries": {
+      "questionId": "3376",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "String",
+        "Trie"
+      ]
+    },
+    "longest-strictly-increasing-or-strictly-decreasing-subarray": {
+      "questionId": "3372",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array"
+      ]
+    },
+    "make-a-square-with-the-same-color": {
+      "questionId": "3398",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Matrix",
+        "Enumeration"
+      ]
+    },
+    "mark-elements-on-array-by-performing-queries": {
+      "questionId": "3306",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Simulation"
+      ]
+    },
+    "maximize-consecutive-elements-in-an-array-after-modification": {
+      "questionId": "3298",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Sorting"
+      ]
+    },
+    "maximize-happiness-of-selected-children": {
+      "questionId": "3351",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "maximize-score-of-numbers-in-ranges": {
+      "questionId": "3485",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "maximize-total-cost-of-alternating-subarrays": {
+      "questionId": "3464",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "maximum-difference-score-in-a-grid": {
+      "questionId": "3391",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ]
+    },
+    "maximum-energy-boost-from-two-drinks": {
+      "questionId": "3525",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "maximum-height-of-a-triangle": {
+      "questionId": "3469",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Enumeration"
+      ]
+    },
+    "maximum-length-substring-with-two-occurrences": {
+      "questionId": "3349",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ]
+    },
+    "maximum-multiplication-score": {
+      "questionId": "3518",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "maximum-number-of-moves-to-kill-all-pawns": {
+      "questionId": "3560",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Bit Manipulation",
+        "Breadth-First Search",
+        "Game Theory",
+        "Bitmask"
+      ]
+    },
+    "maximum-number-of-operations-to-move-ones-to-the-end": {
+      "questionId": "3493",
+      "difficulty": "Medium",
+      "topicTags": [
+        "String",
+        "Greedy",
+        "Counting"
+      ]
+    },
+    "maximum-number-of-operations-with-the-same-score-i": {
+      "questionId": "3320",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Simulation"
+      ]
+    },
+    "maximum-number-of-operations-with-the-same-score-ii": {
+      "questionId": "3318",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Memoization"
+      ]
+    },
+    "maximum-palindromes-after-operations": {
+      "questionId": "3317",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Sorting",
+        "Counting"
+      ]
+    },
+    "maximum-points-after-enemy-battles": {
+      "questionId": "3264",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Greedy"
+      ]
+    },
+    "maximum-points-inside-the-square": {
+      "questionId": "3419",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Binary Search",
+        "Sorting"
+      ]
+    },
+    "maximum-prime-difference": {
+      "questionId": "3373",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Number Theory",
+        "Primality Test"
+      ]
+    },
+    "maximum-score-from-grid-operations": {
+      "questionId": "3470",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix",
+        "Prefix Sum"
+      ]
+    },
+    "maximum-strength-of-k-disjoint-subarrays": {
+      "questionId": "3313",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Prefix Sum"
+      ]
+    },
+    "maximum-sum-of-subsequence-with-non-adjacent-elements": {
+      "questionId": "3423",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming",
+        "Segment Tree"
+      ]
+    },
+    "maximum-total-damage-with-spell-casting": {
+      "questionId": "3437",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Two Pointers",
+        "Binary Search",
+        "Dynamic Programming",
+        "Sorting",
+        "Counting"
+      ]
+    },
+    "maximum-total-reward-using-operations-i": {
+      "questionId": "3442",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Sorting"
+      ]
+    },
+    "maximum-total-reward-using-operations-ii": {
+      "questionId": "3443",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Sorting"
+      ]
+    },
+    "maximum-value-sum-by-placing-three-rooks-i": {
+      "questionId": "3550",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix",
+        "Enumeration"
+      ]
+    },
+    "maximum-value-sum-by-placing-three-rooks-ii": {
+      "questionId": "3542",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix",
+        "Enumeration"
+      ]
+    },
+    "maximum-xor-score-subarray-queries": {
+      "questionId": "3551",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming"
+      ]
+    },
+    "minimize-manhattan-distances": {
+      "questionId": "3344",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Geometry",
+        "Sorting",
+        "Ordered Set"
+      ]
+    },
+    "minimum-amount-of-damage-dealt-to-bob": {
+      "questionId": "3531",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "minimum-array-changes-to-make-differences-equal": {
+      "questionId": "3498",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ]
+    },
+    "minimum-array-end": {
+      "questionId": "3394",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Bit Manipulation"
+      ]
+    },
+    "minimum-average-of-smallest-and-largest-elements": {
+      "questionId": "3471",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ]
+    },
+    "minimum-cost-for-cutting-cake-i": {
+      "questionId": "3494",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Two Pointers",
+        "Dynamic Programming",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "minimum-cost-for-cutting-cake-ii": {
+      "questionId": "3500",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "minimum-cost-to-equalize-array": {
+      "questionId": "3402",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Enumeration"
+      ]
+    },
+    "minimum-cost-walk-in-weighted-graph": {
+      "questionId": "3348",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Bit Manipulation",
+        "Union-Find",
+        "Graph Theory"
+      ]
+    },
+    "minimum-deletions-to-make-string-k-special": {
+      "questionId": "3360",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Sorting",
+        "Counting"
+      ]
+    },
+    "minimum-length-of-anagram-concatenation": {
+      "questionId": "3395",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ]
+    },
+    "minimum-length-of-string-after-operations": {
+      "questionId": "3455",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ]
+    },
+    "minimum-levels-to-gain-more-points": {
+      "questionId": "3355",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Prefix Sum"
+      ]
+    },
+    "minimum-moves-to-pick-k-ones": {
+      "questionId": "3327",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Sliding Window",
+        "Prefix Sum"
+      ]
+    },
+    "minimum-number-of-chairs-in-a-waiting-room": {
+      "questionId": "3426",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String",
+        "Simulation"
+      ]
+    },
+    "minimum-number-of-flips-to-make-binary-grid-palindromic-i": {
+      "questionId": "3526",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Two Pointers",
+        "Matrix"
+      ]
+    },
+    "minimum-number-of-flips-to-make-binary-grid-palindromic-ii": {
+      "questionId": "3524",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Two Pointers",
+        "Matrix"
+      ]
+    },
+    "minimum-number-of-operations-to-make-word-k-periodic": {
+      "questionId": "3384",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ]
+    },
+    "minimum-number-of-operations-to-satisfy-conditions": {
+      "questionId": "3404",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Matrix"
+      ]
+    },
+    "minimum-number-of-seconds-to-make-mountain-height-zero": {
+      "questionId": "3496",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Math",
+        "Binary Search",
+        "Greedy",
+        "Heap (Priority Queue)"
+      ]
+    },
+    "minimum-number-of-valid-strings-to-form-target-i": {
+      "questionId": "3559",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "String",
+        "Binary Search",
+        "Dynamic Programming",
+        "Greedy",
+        "Trie",
+        "Segment Tree",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function"
+      ]
+    },
+    "minimum-number-of-valid-strings-to-form-target-ii": {
+      "questionId": "3557",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "String",
+        "Binary Search",
+        "Dynamic Programming",
+        "Greedy",
+        "Segment Tree",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function"
+      ]
+    },
+    "minimum-operations-to-exceed-threshold-value-i": {
+      "questionId": "3331",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array"
+      ]
+    },
+    "minimum-operations-to-exceed-threshold-value-ii": {
+      "questionId": "3332",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Heap (Priority Queue)",
+        "Simulation"
+      ]
+    },
+    "minimum-operations-to-make-array-equal-to-target": {
+      "questionId": "3454",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Stack",
+        "Greedy",
+        "Monotonic Stack"
+      ]
+    },
+    "minimum-operations-to-make-binary-array-elements-equal-to-one-i": {
+      "questionId": "3475",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Bit Manipulation",
+        "Queue",
+        "Sliding Window",
+        "Prefix Sum"
+      ]
+    },
+    "minimum-operations-to-make-binary-array-elements-equal-to-one-ii": {
+      "questionId": "3477",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ]
+    },
+    "minimum-operations-to-make-median-of-array-equal-to-k": {
+      "questionId": "3387",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "minimum-operations-to-write-the-letter-y-on-a-grid": {
+      "questionId": "3335",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Matrix",
+        "Counting"
+      ]
+    },
+    "minimum-rectangles-to-cover-points": {
+      "questionId": "3390",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ]
+    },
+    "minimum-substring-partition-of-equal-character-frequency": {
+      "questionId": "3403",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Dynamic Programming",
+        "Counting"
+      ]
+    },
+    "minimum-sum-of-values-by-dividing-array": {
+      "questionId": "3364",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Segment Tree",
+        "Queue"
+      ]
+    },
+    "minimum-time-to-revert-word-to-initial-state-i": {
+      "questionId": "3297",
+      "difficulty": "Medium",
+      "topicTags": [
+        "String",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function"
+      ]
+    },
+    "minimum-time-to-revert-word-to-initial-state-ii": {
+      "questionId": "3296",
+      "difficulty": "Hard",
+      "topicTags": [
+        "String",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function"
+      ]
+    },
+    "minimum-time-to-visit-disappearing-nodes": {
+      "questionId": "3389",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Graph Theory",
+        "Heap (Priority Queue)",
+        "Shortest Path"
+      ]
+    },
+    "modify-the-matrix": {
+      "questionId": "3330",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Matrix"
+      ]
+    },
+    "most-frequent-ids": {
+      "questionId": "3363",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Heap (Priority Queue)",
+        "Ordered Set"
+      ]
+    },
+    "most-frequent-prime": {
+      "questionId": "3314",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Matrix",
+        "Counting",
+        "Enumeration",
+        "Number Theory",
+        "Primality Test",
+        "Sieve Theory",
+        "Prime Number Sieve"
+      ]
+    },
+    "number-of-bit-changes-to-make-two-integers-equal": {
+      "questionId": "3508",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Bit Manipulation"
+      ]
+    },
+    "number-of-subarrays-that-match-a-pattern-i": {
+      "questionId": "3269",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function"
+      ]
+    },
+    "number-of-subarrays-that-match-a-pattern-ii": {
+      "questionId": "3290",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Rolling Hash",
+        "String Matching",
+        "Hash Function"
+      ]
+    },
+    "number-of-subarrays-with-and-value-of-k": {
+      "questionId": "3466",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Bit Manipulation",
+        "Segment Tree"
+      ]
+    },
+    "peaks-in-array": {
+      "questionId": "3438",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Binary Indexed Tree",
+        "Segment Tree"
+      ]
+    },
+    "permutation-difference-between-two-strings": {
+      "questionId": "3412",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Hash Table",
+        "String"
+      ]
+    },
+    "reach-end-of-array-with-max-score": {
+      "questionId": "3528",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Greedy"
+      ]
+    },
+    "replace-question-marks-in-string-to-minimize-its-value": {
+      "questionId": "3354",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Counting"
+      ]
+    },
+    "report-spam-message": {
+      "questionId": "3541",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "String"
+      ]
+    },
+    "right-triangles": {
+      "questionId": "3388",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Combinatorics",
+        "Counting"
+      ]
+    },
+    "score-of-a-string": {
+      "questionId": "3379",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String"
+      ]
+    },
+    "select-cells-in-grid-with-maximum-score": {
+      "questionId": "3563",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Bit Manipulation",
+        "Matrix",
+        "Bitmask"
+      ]
+    },
+    "shortest-distance-after-road-addition-queries-i": {
+      "questionId": "3517",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Breadth-First Search",
+        "Graph Theory"
+      ]
+    },
+    "shortest-distance-after-road-addition-queries-ii": {
+      "questionId": "3514",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Array",
+        "Greedy",
+        "Graph Theory",
+        "Ordered Set"
+      ]
+    },
+    "shortest-subarray-with-or-at-least-k-i": {
+      "questionId": "3381",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Bit Manipulation",
+        "Sliding Window"
+      ]
+    },
+    "shortest-subarray-with-or-at-least-k-ii": {
+      "questionId": "3380",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Bit Manipulation",
+        "Sliding Window"
+      ]
+    },
+    "shortest-uncommon-substring-in-an-array": {
+      "questionId": "3356",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Trie"
+      ]
+    },
+    "snake-in-matrix": {
+      "questionId": "3533",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "String",
+        "Simulation"
+      ]
+    },
+    "special-array-i": {
+      "questionId": "3429",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array"
+      ]
+    },
+    "special-array-ii": {
+      "questionId": "3427",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Binary Search",
+        "Prefix Sum"
+      ]
+    },
+    "split-the-array": {
+      "questionId": "3324",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ]
+    },
+    "string-compression-iii": {
+      "questionId": "3451",
+      "difficulty": "Medium",
+      "topicTags": [
+        "String"
+      ]
+    },
+    "sum-of-digit-differences-of-all-pairs": {
+      "questionId": "3416",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Counting"
+      ]
+    },
+    "taking-maximum-energy-from-the-mystic-dungeon": {
+      "questionId": "3383",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Array",
+        "Dynamic Programming",
+        "Prefix Sum"
+      ]
+    },
+    "the-two-sneaky-numbers-of-digitville": {
+      "questionId": "3581",
+      "difficulty": "Easy",
+      "topicTags": [
+        "Array",
+        "Hash Table",
+        "Math"
+      ]
+    },
+    "time-taken-to-mark-all-nodes": {
+      "questionId": "3532",
+      "difficulty": "Hard",
+      "topicTags": [
+        "Dynamic Programming",
+        "Tree",
+        "Depth-First Search",
+        "Graph Theory",
+        "DP on Trees"
+      ]
+    },
+    "valid-word": {
+      "questionId": "3396",
+      "difficulty": "Easy",
+      "topicTags": [
+        "String"
+      ]
+    },
+    "vowels-game-in-a-string": {
+      "questionId": "3462",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Math",
+        "String",
+        "Brainteaser",
+        "Game Theory"
+      ]
+    },
+    "water-bottles-ii": {
+      "questionId": "3336",
+      "difficulty": "Medium",
+      "topicTags": [
+        "Math",
+        "Simulation"
+      ]
+    }
+  },
+  "failed_slugs": []
+}
